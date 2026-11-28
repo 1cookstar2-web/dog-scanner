@@ -1,5 +1,29 @@
 [
   {
+    "url": "https://spanielaid.co.uk/spaniel/lincoln-sa5652/",
+    "name": "Lincoln",
+    "breed": "English springer spaniel",
+    "age": "1 year",
+    "sex": "Male",
+    "location": "Sidlesham, West Sussex, England",
+    "distance_miles": 19.6,
+    "source": "Spaniel Aid",
+    "reserved": false,
+    "first_seen": "2026-11-28T21:25:29.780013+00:00"
+  },
+  {
+    "url": "https://spanielaid.co.uk/spaniel/theo-sa5783/",
+    "name": "Theo",
+    "breed": "Working cocker spaniel",
+    "age": "6 years 3 months",
+    "sex": "Male",
+    "location": "Atherstone, Warwickshire, England",
+    "distance_miles": 106.6,
+    "source": "Spaniel Aid",
+    "reserved": false,
+    "first_seen": "2026-11-28T21:25:29.780013+00:00"
+  },
+  {
     "url": "https://www.ferneanimalsanctuary.org/animal/teddy/",
     "name": "Teddy",
     "breed": "Collie/Springer match",
@@ -8,18 +32,6 @@
     "location": "Ferne Animal Sanctuary (Chard, Somerset)",
     "distance_miles": 86.4,
     "source": "Ferne",
-    "reserved": false,
-    "first_seen": "2026-11-28T13:41:41.967973+00:00"
-  },
-  {
-    "url": "https://www.caessr.org.uk/rehoming/dogs/needing-homes.html#vinny",
-    "name": "Vinny",
-    "breed": "Cocker / English Springer Spaniel",
-    "age": null,
-    "sex": null,
-    "location": "CAESSR (UK-wide fosters)",
-    "distance_miles": null,
-    "source": "CAESSR",
     "reserved": false,
     "first_seen": "2026-11-28T13:41:41.967973+00:00"
   },
@@ -60,18 +72,6 @@
     "first_seen": "2026-11-27T23:00:51.307651+00:00"
   },
   {
-    "url": "https://spanielaid.co.uk/spaniel/roscoe-sa5692-foster-with-a-view-to-adopt/",
-    "name": "Roscoe",
-    "breed": "Foster with a Sprocker",
-    "age": "3 years",
-    "sex": "Male",
-    "location": "Colchester, Essex, England",
-    "distance_miles": 92.2,
-    "source": "Spaniel Aid",
-    "reserved": false,
-    "first_seen": "2026-11-27T14:48:58.303094+00:00"
-  },
-  {
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/terrier-patterdale/3680217",
     "name": "Baxter",
     "breed": "Terrier (Patterdale) Cross \u00d7 Collie (Border)",
@@ -110,7 +110,7 @@
   {
     "url": "https://spanielaid.co.uk/spaniel/memphis-sa5773-foster-with-a-view-to-adopt/",
     "name": "Memphis",
-    "breed": "Foster with a Sprocker (Springer x Cocker spaniel)",
+    "breed": "Spaniel (mix)",
     "age": "18 months",
     "sex": "Male",
     "location": "Warrington, Cheshire, England",
@@ -320,18 +320,6 @@
     "location": "Teckels Animal Sanctuary (Whitminster, Glos)",
     "distance_miles": 90.0,
     "source": "Teckels Animal Sanctuary",
-    "reserved": false,
-    "first_seen": "2026-11-19T16:46:33.761393+00:00"
-  },
-  {
-    "url": "https://spanielaid.co.uk/spaniel/enzo-sa5711-and-leo-sa5710/",
-    "name": "Enzo",
-    "breed": "Spaniel (mix)",
-    "age": "18 months",
-    "sex": null,
-    "location": "Wigan, England",
-    "distance_miles": null,
-    "source": "Spaniel Aid",
     "reserved": false,
     "first_seen": "2026-11-19T16:46:33.761393+00:00"
   },
@@ -624,18 +612,6 @@
     "first_seen": "2026-11-04T17:31:12.168025+00:00"
   },
   {
-    "url": "https://mutts-in-distress.org.uk/mutts-dogs/#octavia",
-    "name": "Octavia",
-    "breed": "Border Collie",
-    "age": "2 years",
-    "sex": "Female",
-    "location": "Mutts in Distress (Herts/Essex)",
-    "distance_miles": 87.0,
-    "source": "Mutts in Distress",
-    "reserved": false,
-    "first_seen": "2026-11-02T19:40:48.216181+00:00"
-  },
-  {
     "url": "https://www.dogsblog.com/carly-21/",
     "name": "Carly",
     "breed": "Border Collie",
@@ -696,30 +672,6 @@
     "first_seen": "2026-10-26T14:12:24.536512+00:00"
   },
   {
-    "url": "https://collierescueroughandsmooth.co.uk/need-adoption/major-wrexham/",
-    "name": "Major \u2013 Nottingam",
-    "breed": "Sable & White Rough Collie",
-    "age": "2 years",
-    "sex": "Male",
-    "location": "Collie Rescue R&S (Sheffield HQ; UK-wide home-check/fosters)",
-    "distance_miles": 180.8,
-    "source": "Collie Rescue R&S",
-    "reserved": false,
-    "first_seen": "2026-10-26T14:12:24.536512+00:00"
-  },
-  {
-    "url": "https://thebordercolliespot.com/dogs-needing-homes/#basil",
-    "name": "Basil",
-    "breed": "Border Collie (rescue specialist)",
-    "age": null,
-    "sex": null,
-    "location": "Border Collie Spot (Binfield, Berkshire)",
-    "distance_miles": 45.8,
-    "source": "Border Collie Spot",
-    "reserved": false,
-    "first_seen": "2026-10-25T16:41:14.011811+00:00"
-  },
-  {
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3671067",
     "name": "Bryony",
     "breed": "Collie (Border)",
@@ -766,30 +718,6 @@
     "source": "Many Tears",
     "reserved": false,
     "first_seen": "2026-10-20T12:18:26.107983+00:00"
-  },
-  {
-    "url": "https://www.caessr.org.uk/rehoming/dogs/needing-homes.html#reggie",
-    "name": "Reggie",
-    "breed": "Cocker / English Springer Spaniel",
-    "age": null,
-    "sex": null,
-    "location": "CAESSR (UK-wide fosters)",
-    "distance_miles": null,
-    "source": "CAESSR",
-    "reserved": false,
-    "first_seen": "2026-10-15T12:31:05.810334+00:00"
-  },
-  {
-    "url": "https://www.caessr.org.uk/rehoming/dogs/needing-homes.html#ronnie",
-    "name": "Ronnie",
-    "breed": "Cocker / English Springer Spaniel",
-    "age": null,
-    "sex": null,
-    "location": "CAESSR (UK-wide fosters)",
-    "distance_miles": null,
-    "source": "CAESSR",
-    "reserved": false,
-    "first_seen": "2026-10-15T12:31:05.810334+00:00"
   },
   {
     "url": "https://www.ferneanimalsanctuary.org/animal/chase/",
@@ -948,18 +876,6 @@
     "first_seen": "2026-08-07T08:41:40.384989+00:00"
   },
   {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6030/",
-    "name": "Enfys",
-    "breed": "Cocker Spaniel",
-    "age": "4 years",
-    "sex": "Female",
-    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
-    "reserved": false,
-    "first_seen": "2026-08-06T12:17:53.465165+00:00"
-  },
-  {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6041/",
     "name": "Fallon",
     "breed": "Collie",
@@ -1056,6 +972,18 @@
     "first_seen": null
   },
   {
+    "url": "https://rrauk.com/floki-handsome-intelligent-blue-merle-border-collie/",
+    "name": "Floki",
+    "breed": "Collie/Springer match (Romanian rescue)",
+    "age": null,
+    "sex": null,
+    "location": "RRAUK (Hampshire / Bordon fosters)",
+    "distance_miles": 23.4,
+    "source": "RRAUK",
+    "reserved": false,
+    "first_seen": null
+  },
+  {
     "url": "https://www.arundawndogrescue.co.uk/bigwins",
     "name": "Bigwins",
     "breed": "Collie/Springer match",
@@ -1064,18 +992,6 @@
     "location": "Arundawn Dog Rescue (Horsham, West Sussex)",
     "distance_miles": 34.7,
     "source": "Arundawn",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://www.epsomcaninerescue.org.uk/dogs-for-homing/#reggie",
-    "name": "Reggie",
-    "breed": "Collie Cross Lurcher",
-    "age": "4y 11m",
-    "sex": "Male",
-    "location": "Epsom Canine (Epsom, Surrey)",
-    "distance_miles": 48.9,
-    "source": "Epsom Canine",
     "reserved": false,
     "first_seen": null
   },
@@ -1188,30 +1104,6 @@
     "first_seen": null
   },
   {
-    "url": "https://essw.co.uk/#milo",
-    "name": "Milo",
-    "breed": "English Springer Spaniel (rescue specialist)",
-    "age": null,
-    "sex": null,
-    "location": "ESSW foster (Devon)",
-    "distance_miles": 120.6,
-    "source": "ESSW",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://essw.co.uk/#parker",
-    "name": "Parker",
-    "breed": "English Springer Spaniel (rescue specialist)",
-    "age": null,
-    "sex": null,
-    "location": "ESSW foster (Dartmoor)",
-    "distance_miles": 129.4,
-    "source": "ESSW",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
     "url": "https://www.protectingprelovedbordercollies.org.uk/dogs-for-rehoming#buddy",
     "name": "Buddy",
     "breed": "Border Collie (rescue specialist)",
@@ -1280,90 +1172,6 @@
     "location": "South East England",
     "distance_miles": null,
     "source": "Dogsblog",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://essw.co.uk/#aimee",
-    "name": "Aimee",
-    "breed": "English Springer Spaniel (rescue specialist)",
-    "age": null,
-    "sex": null,
-    "location": "ESSW (UK-wide fosters; enquire for closest)",
-    "distance_miles": null,
-    "source": "ESSW",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://essw.co.uk/#barnaby",
-    "name": "Barnaby",
-    "breed": "English Springer Spaniel (rescue specialist)",
-    "age": null,
-    "sex": null,
-    "location": "ESSW (UK-wide fosters; enquire for closest)",
-    "distance_miles": null,
-    "source": "ESSW",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://essw.co.uk/#elsie",
-    "name": "Elsie",
-    "breed": "English Springer Spaniel (rescue specialist)",
-    "age": null,
-    "sex": null,
-    "location": "ESSW (UK-wide fosters; enquire for closest)",
-    "distance_miles": null,
-    "source": "ESSW",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://essw.co.uk/#heidi",
-    "name": "Heidi",
-    "breed": "English Springer Spaniel (rescue specialist)",
-    "age": null,
-    "sex": null,
-    "location": "ESSW (UK-wide fosters; enquire for closest)",
-    "distance_miles": null,
-    "source": "ESSW",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://essw.co.uk/#momo",
-    "name": "Momo",
-    "breed": "English Springer Spaniel (rescue specialist)",
-    "age": null,
-    "sex": null,
-    "location": "ESSW (UK-wide fosters; enquire for closest)",
-    "distance_miles": null,
-    "source": "ESSW",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://essw.co.uk/#pixie",
-    "name": "Pixie",
-    "breed": "English Springer Spaniel (rescue specialist)",
-    "age": null,
-    "sex": null,
-    "location": "ESSW (UK-wide fosters; enquire for closest)",
-    "distance_miles": null,
-    "source": "ESSW",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://essw.co.uk/#skye",
-    "name": "Skye",
-    "breed": "English Springer Spaniel (rescue specialist)",
-    "age": null,
-    "sex": null,
-    "location": "ESSW (UK-wide fosters; enquire for closest)",
-    "distance_miles": null,
-    "source": "ESSW",
     "reserved": false,
     "first_seen": null
   },
