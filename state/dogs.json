@@ -492,18 +492,6 @@
     "first_seen": "2026-11-12T18:45:52.326343+00:00"
   },
   {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6309/",
-    "name": "Rowena",
-    "breed": "Cocker Spaniel",
-    "age": "3 years",
-    "sex": "Female",
-    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
-    "reserved": false,
-    "first_seen": "2026-11-12T10:58:34.662147+00:00"
-  },
-  {
     "url": "https://www.protectingprelovedbordercollies.org.uk/dogs-for-rehoming#comet",
     "name": "COMET",
     "breed": "Border Collie (rescue specialist)",
@@ -668,7 +656,7 @@
     "location": "Margaret Green (Wareham, Dorset)",
     "distance_miles": 49.7,
     "source": "Margaret Green",
-    "reserved": false,
+    "reserved": true,
     "first_seen": "2026-10-30T15:43:59.398394+00:00"
   },
   {
@@ -934,18 +922,6 @@
     "source": "Woodgreen Pets Charity",
     "reserved": false,
     "first_seen": "2026-08-16T10:56:06.088545+00:00"
-  },
-  {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6042/",
-    "name": "Faith",
-    "breed": "Collie",
-    "age": "10 months",
-    "sex": "Female",
-    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
-    "reserved": false,
-    "first_seen": "2026-08-07T08:41:40.384989+00:00"
   },
   {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6041/",
