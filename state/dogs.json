@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://dogsnhomes.org.uk/adopt-a-dog/male-brittany-spaniel-for-adoption/",
+    "name": "Biscuit",
+    "breed": "Spaniel",
+    "age": "4 months",
+    "sex": "Male",
+    "location": "Dogs N Homes (Fleet, Hampshire)",
+    "distance_miles": 35.0,
+    "source": "Dogs N Homes",
+    "reserved": false,
+    "first_seen": "2026-11-30T09:48:04.714816+00:00"
+  },
+  {
     "url": "https://spanielaid.co.uk/spaniel/lincoln-sa5652/",
     "name": "Lincoln",
     "breed": "English springer spaniel",
@@ -204,18 +216,6 @@
     "first_seen": "2026-11-24T20:23:30.009258+00:00"
   },
   {
-    "url": "https://www.pets4homes.co.uk/classifieds/hzliebeo0-darling-maddie-stroud/",
-    "name": "Darling Maddie",
-    "breed": "English Springer Spaniel",
-    "age": "12 years",
-    "sex": null,
-    "location": "Stroud, Gloucestershire",
-    "distance_miles": 90.2,
-    "source": "Pets4Homes (Rescue)",
-    "reserved": false,
-    "first_seen": "2026-11-24T20:23:30.009258+00:00"
-  },
-  {
     "url": "https://spanielaid.co.uk/spaniel/merle-sa5773/",
     "name": "Merle",
     "breed": "Cocker spaniel",
@@ -226,18 +226,6 @@
     "source": "Spaniel Aid",
     "reserved": false,
     "first_seen": "2026-11-24T20:23:30.009258+00:00"
-  },
-  {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/spaniel-english-springer/3669661",
-    "name": "Rocco",
-    "breed": "Spaniel (English Springer)",
-    "age": "3y 5m",
-    "sex": "Male",
-    "location": "Dogs Trust Newbury (Berkshire)",
-    "distance_miles": 45.3,
-    "source": "Dogs Trust",
-    "reserved": true,
-    "first_seen": "2026-11-22T17:17:37.088735+00:00"
   },
   {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6359/",
@@ -346,18 +334,6 @@
     "source": "Woodgreen Pets Charity",
     "reserved": false,
     "first_seen": "2026-11-18T18:00:07.010358+00:00"
-  },
-  {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/spaniel-english-springer/3673075",
-    "name": "Ludo",
-    "breed": "Spaniel (English Springer)",
-    "age": "7y 8m",
-    "sex": "Male",
-    "location": "Dogs Trust Evesham (Worcestershire)",
-    "distance_miles": 99.5,
-    "source": "Dogs Trust",
-    "reserved": false,
-    "first_seen": "2026-11-17T19:14:03.472273+00:00"
   },
   {
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670364",
