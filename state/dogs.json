@@ -1,5 +1,77 @@
 [
   {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3680172",
+    "name": "Avery",
+    "breed": "Collie (Border)",
+    "age": "3 years",
+    "sex": "Female",
+    "location": "Dogs Trust Harefield (West London)",
+    "distance_miles": 60.6,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-12-02T09:23:42.226244+00:00"
+  },
+  {
+    "url": "https://spanielaid.co.uk/spaniel/buddy-sa5776/",
+    "name": "Buddy",
+    "breed": "Cocker spaniel",
+    "age": "1 year 11 months",
+    "sex": "Male",
+    "location": "Southend on Sea, Essex, England",
+    "distance_miles": 92.2,
+    "source": "Spaniel Aid",
+    "reserved": false,
+    "first_seen": "2026-12-02T09:23:42.226244+00:00"
+  },
+  {
+    "url": "https://spanielaid.co.uk/spaniel/murphy-sa5778/",
+    "name": "Murphy",
+    "breed": "Working cocker spaniel",
+    "age": "2 years 10 months",
+    "sex": "Male",
+    "location": "York, England",
+    "distance_miles": null,
+    "source": "Spaniel Aid",
+    "reserved": false,
+    "first_seen": "2026-12-02T09:23:42.226244+00:00"
+  },
+  {
+    "url": "https://spanielaid.co.uk/spaniel/stanley-sa5709/",
+    "name": "Stanley",
+    "breed": "Show cocker spaniel",
+    "age": "4 years 7 months",
+    "sex": null,
+    "location": "Spaniel Aid foster (UK)",
+    "distance_miles": null,
+    "source": "Spaniel Aid",
+    "reserved": false,
+    "first_seen": "2026-12-02T09:23:42.226244+00:00"
+  },
+  {
+    "url": "https://spanielaid.co.uk/spaniel/nova-sa5799/",
+    "name": "Nova",
+    "breed": "Spaniel (mix)",
+    "age": "6 months",
+    "sex": "Female",
+    "location": "Kenilworth, Warwickshire, England",
+    "distance_miles": 106.6,
+    "source": "Spaniel Aid",
+    "reserved": false,
+    "first_seen": "2026-12-02T09:23:42.226244+00:00"
+  },
+  {
+    "url": "https://spanielaid.co.uk/spaniel/enzo-sa5727/",
+    "name": "Enzo",
+    "breed": "Cocker spaniel",
+    "age": "18 months",
+    "sex": "Male",
+    "location": "Staffordshire, England",
+    "distance_miles": 151.9,
+    "source": "Spaniel Aid",
+    "reserved": false,
+    "first_seen": "2026-12-02T09:23:42.226244+00:00"
+  },
+  {
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3681514",
     "name": "Mickey",
     "breed": "Collie (Border) Cross",
@@ -34,18 +106,6 @@
     "source": "Spaniel Aid",
     "reserved": false,
     "first_seen": "2026-11-30T22:57:22.118714+00:00"
-  },
-  {
-    "url": "https://dogsnhomes.org.uk/adopt-a-dog/male-brittany-spaniel-for-adoption/",
-    "name": "Biscuit",
-    "breed": "Spaniel",
-    "age": "4 months",
-    "sex": "Male",
-    "location": "Dogs N Homes (Fleet, Hampshire)",
-    "distance_miles": 35.0,
-    "source": "Dogs N Homes",
-    "reserved": false,
-    "first_seen": "2026-11-30T09:48:04.714816+00:00"
   },
   {
     "url": "https://spanielaid.co.uk/spaniel/lincoln-sa5652/",
@@ -133,7 +193,7 @@
   },
   {
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/terrier-patterdale/3680217",
-    "name": "Baxter",
+    "name": "Jax",
     "breed": "Terrier (Patterdale) Cross \u00d7 Collie (Border)",
     "age": "1y 6m",
     "sex": "Male",
@@ -264,18 +324,6 @@
     "first_seen": "2026-11-22T09:22:04.323971+00:00"
   },
   {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6364/",
-    "name": "Aderyn",
-    "breed": "Cocker Spaniel",
-    "age": "6 years",
-    "sex": "Female",
-    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
-    "reserved": false,
-    "first_seen": "2026-11-21T16:36:24.549415+00:00"
-  },
-  {
     "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/darci",
     "name": "Darci",
     "breed": "Collie",
@@ -358,18 +406,6 @@
     "source": "Woodgreen Pets Charity",
     "reserved": false,
     "first_seen": "2026-11-18T18:00:07.010358+00:00"
-  },
-  {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/spaniel-english-springer/3673075",
-    "name": "Ludo",
-    "breed": "Spaniel (English Springer)",
-    "age": "7y 8m",
-    "sex": "Male",
-    "location": "Dogs Trust Evesham (Worcestershire)",
-    "distance_miles": 99.5,
-    "source": "Dogs Trust",
-    "reserved": false,
-    "first_seen": "2026-11-17T19:14:03.472273+00:00"
   },
   {
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670364",
@@ -538,6 +574,18 @@
     "source": "PPBC",
     "reserved": false,
     "first_seen": "2026-11-11T15:39:10.994097+00:00"
+  },
+  {
+    "url": "https://www.ferneanimalsanctuary.org/animal/milo/",
+    "name": "Milo",
+    "breed": "Collie/Springer match",
+    "age": null,
+    "sex": "Male",
+    "location": "Ferne Animal Sanctuary (Chard, Somerset)",
+    "distance_miles": 86.4,
+    "source": "Ferne",
+    "reserved": false,
+    "first_seen": "2026-11-08T16:17:08.636589+00:00"
   },
   {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6306/",
@@ -816,18 +864,6 @@
     "first_seen": "2026-09-20T11:41:44.983475+00:00"
   },
   {
-    "url": "https://dbarc.org.uk/animals-for-rehoming/p/gz46tr766wr68dr-kchc5-c9yck-grhr7-y2ssc-8ncm3-xwplp-t42dl-ml6xc-krphj-ew2jc-hwry6-29sk3-n4xtb-hpwy8-pxm8l-rb93j-9hxbm-94n97-7xjns-at9t4-w597y-yptt9-9yp79-byd6z-7edad-s3b46-g29t9-as5le-3c6yy-tg92n",
-    "name": "Max",
-    "breed": "Collie Cross",
-    "age": "Aprox. 7 Years",
-    "sex": "Male",
-    "location": "DBARC (Hurst, Wokingham)",
-    "distance_miles": 46.3,
-    "source": "DBARC",
-    "reserved": false,
-    "first_seen": "2026-09-12T22:31:44.670962+00:00"
-  },
-  {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6098/",
     "name": "Moxy",
     "breed": "Cocker Spaniel",
@@ -896,7 +932,7 @@
     "location": "Battersea Old Windsor",
     "distance_miles": 50.8,
     "source": "Battersea",
-    "reserved": true,
+    "reserved": false,
     "first_seen": "2026-08-17T16:25:19.691416+00:00"
   },
   {
