@@ -1,15 +1,39 @@
 [
   {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3680172",
-    "name": "Avery",
-    "breed": "Collie (Border)",
+    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/bailey",
+    "name": "Bailey",
+    "breed": "Spaniel: Cocker",
+    "age": "9 Months",
+    "sex": null,
+    "location": "Battersea Old Windsor",
+    "distance_miles": 50.8,
+    "source": "Battersea",
+    "reserved": false,
+    "first_seen": "2026-12-03T11:54:10.268963+00:00"
+  },
+  {
+    "url": "https://www.manytearsrescue.org/adopt/dogs/6382/",
+    "name": "Aniseed",
+    "breed": "Cocker Spaniel",
+    "age": "2 years",
+    "sex": "Female",
+    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
+    "distance_miles": 150.3,
+    "source": "Many Tears",
+    "reserved": false,
+    "first_seen": "2026-12-03T11:54:10.268963+00:00"
+  },
+  {
+    "url": "https://www.manytearsrescue.org/adopt/dogs/6361/",
+    "name": "Azuki",
+    "breed": "Cocker Spaniel",
     "age": "3 years",
     "sex": "Female",
-    "location": "Dogs Trust Harefield (West London)",
-    "distance_miles": 60.6,
-    "source": "Dogs Trust",
+    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
+    "distance_miles": 150.3,
+    "source": "Many Tears",
     "reserved": false,
-    "first_seen": "2026-12-02T09:23:42.226244+00:00"
+    "first_seen": "2026-12-03T11:54:10.268963+00:00"
   },
   {
     "url": "https://spanielaid.co.uk/spaniel/buddy-sa5776/",
@@ -48,15 +72,15 @@
     "first_seen": "2026-12-02T09:23:42.226244+00:00"
   },
   {
-    "url": "https://spanielaid.co.uk/spaniel/nova-sa5799/",
-    "name": "Nova",
-    "breed": "Spaniel (mix)",
-    "age": "6 months",
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3680172",
+    "name": "Avery",
+    "breed": "Collie (Border)",
+    "age": "3 years",
     "sex": "Female",
-    "location": "Kenilworth, Warwickshire, England",
-    "distance_miles": 106.6,
-    "source": "Spaniel Aid",
-    "reserved": false,
+    "location": "Dogs Trust Harefield (West London)",
+    "distance_miles": 60.6,
+    "source": "Dogs Trust",
+    "reserved": true,
     "first_seen": "2026-12-02T09:23:42.226244+00:00"
   },
   {
@@ -82,30 +106,6 @@
     "source": "Dogs Trust",
     "reserved": false,
     "first_seen": "2026-12-01T11:33:32.896699+00:00"
-  },
-  {
-    "url": "https://spanielaid.co.uk/spaniel/buddy-sa5775/",
-    "name": "Buddy",
-    "breed": "Spaniel (mix)",
-    "age": "8 years",
-    "sex": "Male",
-    "location": "Swindon, Wiltshire, England",
-    "distance_miles": 54.1,
-    "source": "Spaniel Aid",
-    "reserved": false,
-    "first_seen": "2026-11-30T22:57:22.118714+00:00"
-  },
-  {
-    "url": "https://spanielaid.co.uk/spaniel/monty-sa5730/",
-    "name": "Monty",
-    "breed": "Spaniel (mix)",
-    "age": "1 year",
-    "sex": "Male",
-    "location": "Barnstaple, Devon, England",
-    "distance_miles": 120.6,
-    "source": "Spaniel Aid",
-    "reserved": false,
-    "first_seen": "2026-11-30T22:57:22.118714+00:00"
   },
   {
     "url": "https://spanielaid.co.uk/spaniel/lincoln-sa5652/",
@@ -195,23 +195,11 @@
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/terrier-patterdale/3680217",
     "name": "Jax",
     "breed": "Terrier (Patterdale) Cross \u00d7 Collie (Border)",
-    "age": "1y 6m",
+    "age": "1y 7m",
     "sex": "Male",
     "location": "Dogs Trust Evesham (Worcestershire)",
     "distance_miles": 99.5,
     "source": "Dogs Trust",
-    "reserved": false,
-    "first_seen": "2026-11-27T14:48:58.303094+00:00"
-  },
-  {
-    "url": "https://spanielaid.co.uk/spaniel/magnus-sa5685/",
-    "name": "Magnus",
-    "breed": "Spaniel (mix)",
-    "age": "4 years",
-    "sex": "Male",
-    "location": "Derby, Derbyshire, England",
-    "distance_miles": 161.1,
-    "source": "Spaniel Aid",
     "reserved": false,
     "first_seen": "2026-11-27T14:48:58.303094+00:00"
   },
@@ -348,6 +336,18 @@
     "first_seen": "2026-11-20T20:47:07.425667+00:00"
   },
   {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670877",
+    "name": "Crystal",
+    "breed": "Collie (Border) Cross",
+    "age": "7 years",
+    "sex": "Female",
+    "location": "Dogs Trust Harefield (West London)",
+    "distance_miles": 60.6,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-11-20T12:46:58.893078+00:00"
+  },
+  {
     "url": "https://spanielaid.co.uk/spaniel/angel-sa5765/",
     "name": "Angel",
     "breed": "Cocker spaniel",
@@ -357,18 +357,6 @@
     "distance_miles": null,
     "source": "Spaniel Aid",
     "reserved": false,
-    "first_seen": "2026-11-20T12:46:58.893078+00:00"
-  },
-  {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670877",
-    "name": "Crystal",
-    "breed": "Collie (Border) Cross",
-    "age": "7 years",
-    "sex": "Female",
-    "location": "Dogs Trust Harefield (West London)",
-    "distance_miles": 60.6,
-    "source": "Dogs Trust",
-    "reserved": true,
     "first_seen": "2026-11-20T12:46:58.893078+00:00"
   },
   {
@@ -408,6 +396,18 @@
     "first_seen": "2026-11-18T18:00:07.010358+00:00"
   },
   {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/spaniel-english-springer/3673075",
+    "name": "Ludo",
+    "breed": "Spaniel (English Springer)",
+    "age": "7y 8m",
+    "sex": "Male",
+    "location": "Dogs Trust Evesham (Worcestershire)",
+    "distance_miles": 99.5,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-11-17T19:14:03.472273+00:00"
+  },
+  {
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670364",
     "name": "Thistle",
     "breed": "Collie (Border) Cross",
@@ -440,18 +440,6 @@
     "location": "Battersea Brands Hatch",
     "distance_miles": 67.4,
     "source": "Battersea",
-    "reserved": false,
-    "first_seen": "2026-11-16T18:24:31.066712+00:00"
-  },
-  {
-    "url": "https://spanielaid.co.uk/spaniel/teddy-sa5748/",
-    "name": "Teddy",
-    "breed": "Spaniel (mix)",
-    "age": "4 years",
-    "sex": "Male",
-    "location": "Chipping Norton, Oxfordshire, England",
-    "distance_miles": 68.6,
-    "source": "Spaniel Aid",
     "reserved": false,
     "first_seen": "2026-11-16T18:24:31.066712+00:00"
   },
@@ -516,22 +504,10 @@
     "first_seen": "2026-11-12T18:45:52.326343+00:00"
   },
   {
-    "url": "https://themayhew.org/dogs/milo-3/",
-    "name": "Milo",
-    "breed": "Springer Spaniel",
-    "age": "5 years 7 months old",
-    "sex": null,
-    "location": "Mayhew (London NW10)",
-    "distance_miles": 62.1,
-    "source": "Mayhew",
-    "reserved": true,
-    "first_seen": "2026-11-12T18:45:52.326343+00:00"
-  },
-  {
     "url": "https://themayhew.org/dogs/ryder/",
     "name": "Ryder",
     "breed": "Springer Spaniel X JRT",
-    "age": "8 months old",
+    "age": "9 months old",
     "sex": null,
     "location": "Mayhew (London NW10)",
     "distance_miles": 62.1,
@@ -590,18 +566,6 @@
   {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6306/",
     "name": "Rhea",
-    "breed": "Cocker Spaniel",
-    "age": "4 years",
-    "sex": "Female",
-    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
-    "reserved": false,
-    "first_seen": "2026-11-08T16:17:08.636589+00:00"
-  },
-  {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6329/",
-    "name": "Venus",
     "breed": "Cocker Spaniel",
     "age": "4 years",
     "sex": "Female",
@@ -780,18 +744,6 @@
     "first_seen": "2026-10-22T09:36:36.959821+00:00"
   },
   {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6286/",
-    "name": "Erin",
-    "breed": "Cocker Spaniel",
-    "age": "5 years",
-    "sex": "Female",
-    "location": "Many Tears (In Foster: Sancton Nr Market Weighton,  East Riding Of Yorkshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
-    "reserved": false,
-    "first_seen": "2026-10-20T12:18:26.107983+00:00"
-  },
-  {
     "url": "https://www.caessr.org.uk/rehoming/dogs/needing-homes.html#reggie",
     "name": "Reggie",
     "breed": "Cocker / English Springer Spaniel",
@@ -932,7 +884,7 @@
     "location": "Battersea Old Windsor",
     "distance_miles": 50.8,
     "source": "Battersea",
-    "reserved": false,
+    "reserved": true,
     "first_seen": "2026-08-17T16:25:19.691416+00:00"
   },
   {
