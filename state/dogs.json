@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/retriever-labrador/3680811",
+    "name": "Lunar",
+    "breed": "Retriever (Labrador) Cross \u00d7 Spaniel (English Springer)",
+    "age": "2y 11m",
+    "sex": "Female",
+    "location": "Dogs Trust Evesham (Worcestershire)",
+    "distance_miles": 99.5,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-12-04T23:26:14.768722+00:00"
+  },
+  {
     "url": "https://themayhew.org/dogs/saka/",
     "name": "Saka",
     "breed": "Cocker Spaniel",
@@ -134,7 +146,7 @@
   {
     "url": "https://spanielaid.co.uk/spaniel/murphy-sa5778/",
     "name": "Murphy",
-    "breed": "Working cocker spaniel",
+    "breed": "Spaniel (mix)",
     "age": "2 years 10 months",
     "sex": "Male",
     "location": "York, England",
@@ -192,18 +204,6 @@
     "first_seen": "2026-12-01T11:33:32.896699+00:00"
   },
   {
-    "url": "https://dogsnhomes.org.uk/adopt-a-dog/male-brittany-spaniel-for-adoption/",
-    "name": "Biscuit",
-    "breed": "Spaniel",
-    "age": "4 months",
-    "sex": "Male",
-    "location": "Dogs N Homes (Fleet, Hampshire)",
-    "distance_miles": 35.0,
-    "source": "Dogs N Homes",
-    "reserved": false,
-    "first_seen": "2026-11-30T09:48:04.714816+00:00"
-  },
-  {
     "url": "https://spanielaid.co.uk/spaniel/lincoln-sa5652/",
     "name": "Lincoln",
     "breed": "English springer spaniel",
@@ -254,7 +254,7 @@
   {
     "url": "https://spanielaid.co.uk/spaniel/archie-sa5658/",
     "name": "Archie",
-    "breed": "Working cocker spaniel",
+    "breed": "Spaniel (mix)",
     "age": "2 years 6 months",
     "sex": "Male",
     "location": "Alfreton, Derbyshire, England",
@@ -272,18 +272,6 @@
     "location": "Teckels Animal Sanctuary (Whitminster, Glos)",
     "distance_miles": 90.0,
     "source": "Teckels Animal Sanctuary",
-    "reserved": false,
-    "first_seen": "2026-11-27T23:00:51.307651+00:00"
-  },
-  {
-    "url": "https://www.pawprints2freedom.co.uk/post/mia-8-year-old-female",
-    "name": "Mia",
-    "breed": "Collie/Springer match",
-    "age": "8 years",
-    "sex": "Female",
-    "location": "Pawprints to Freedom (UK-wide fosters)",
-    "distance_miles": 107.1,
-    "source": "Pawprints to Freedom",
     "reserved": false,
     "first_seen": "2026-11-27T23:00:51.307651+00:00"
   },
@@ -992,6 +980,18 @@
     "location": "Second Chance Animal Rescue (Southampton)",
     "distance_miles": 20.4,
     "source": "Second Chance Animal Rescue",
+    "reserved": false,
+    "first_seen": null
+  },
+  {
+    "url": "https://rrauk.com/floki-handsome-intelligent-blue-merle-border-collie/",
+    "name": "Floki",
+    "breed": "Collie/Springer match (Romanian rescue)",
+    "age": null,
+    "sex": null,
+    "location": "RRAUK (Hampshire / Bordon fosters)",
+    "distance_miles": 23.4,
+    "source": "RRAUK",
     "reserved": false,
     "first_seen": null
   },
