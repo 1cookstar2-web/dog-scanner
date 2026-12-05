@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.caessr.org.uk/rehoming/dogs/needing-homes.html#chester",
+    "name": "Chester",
+    "breed": "Cocker / English Springer Spaniel",
+    "age": null,
+    "sex": null,
+    "location": "CAESSR (UK-wide fosters)",
+    "distance_miles": null,
+    "source": "CAESSR",
+    "reserved": false,
+    "first_seen": "2026-12-05T04:37:21.729332+00:00"
+  },
+  {
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/retriever-labrador/3680811",
     "name": "Lunar",
     "breed": "Retriever (Labrador) Cross \u00d7 Spaniel (English Springer)",
@@ -44,18 +56,6 @@
     "location": "Woodgreen Pets Charity (Godmanchester, Cambs)",
     "distance_miles": 110.5,
     "source": "Woodgreen Pets Charity",
-    "reserved": false,
-    "first_seen": "2026-12-04T16:22:56.662710+00:00"
-  },
-  {
-    "url": "https://www.caessr.org.uk/rehoming/dogs/needing-homes.html#newchester",
-    "name": "Newchester",
-    "breed": "Cocker / English Springer Spaniel",
-    "age": null,
-    "sex": null,
-    "location": "CAESSR (UK-wide fosters)",
-    "distance_miles": null,
-    "source": "CAESSR",
     "reserved": false,
     "first_seen": "2026-12-04T16:22:56.662710+00:00"
   },
@@ -980,18 +980,6 @@
     "location": "Second Chance Animal Rescue (Southampton)",
     "distance_miles": 20.4,
     "source": "Second Chance Animal Rescue",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://rrauk.com/floki-handsome-intelligent-blue-merle-border-collie/",
-    "name": "Floki",
-    "breed": "Collie/Springer match (Romanian rescue)",
-    "age": null,
-    "sex": null,
-    "location": "RRAUK (Hampshire / Bordon fosters)",
-    "distance_miles": 23.4,
-    "source": "RRAUK",
     "reserved": false,
     "first_seen": null
   },
