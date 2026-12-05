@@ -1,5 +1,29 @@
 [
   {
+    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/molly",
+    "name": "Molly",
+    "breed": "Collie: Border",
+    "age": "6 Years\n  \n      ,     2 Months",
+    "sex": null,
+    "location": "Battersea Old Windsor",
+    "distance_miles": 50.8,
+    "source": "Battersea",
+    "reserved": false,
+    "first_seen": "2026-12-05T21:33:43.684283+00:00"
+  },
+  {
+    "url": "https://www.lastchanceanimalrescue.co.uk/kennel/dog.php#Groot",
+    "name": "Groot",
+    "breed": "Dachshund x Cocker Spaniel",
+    "age": null,
+    "sex": null,
+    "location": "Last Chance New Romney",
+    "distance_miles": 85.3,
+    "source": "Last Chance",
+    "reserved": false,
+    "first_seen": "2026-12-05T21:33:43.684283+00:00"
+  },
+  {
     "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/daisy",
     "name": "Daisy",
     "breed": "Spaniel: English Springer",
@@ -8,7 +32,7 @@
     "location": "Battersea Old Windsor",
     "distance_miles": 50.8,
     "source": "Battersea",
-    "reserved": false,
+    "reserved": true,
     "first_seen": "2026-12-05T13:44:22.235434+00:00"
   },
   {
@@ -190,6 +214,18 @@
     "source": "Dogs Trust",
     "reserved": false,
     "first_seen": "2026-12-01T11:33:32.896699+00:00"
+  },
+  {
+    "url": "https://dogsnhomes.org.uk/adopt-a-dog/male-brittany-spaniel-for-adoption/",
+    "name": "Biscuit",
+    "breed": "Spaniel",
+    "age": "4 months",
+    "sex": "Male",
+    "location": "Dogs N Homes (Fleet, Hampshire)",
+    "distance_miles": 35.0,
+    "source": "Dogs N Homes",
+    "reserved": false,
+    "first_seen": "2026-11-30T09:48:04.714816+00:00"
   },
   {
     "url": "https://spanielaid.co.uk/spaniel/lincoln-sa5652/",
@@ -588,6 +624,18 @@
     "first_seen": "2026-11-08T16:17:08.636589+00:00"
   },
   {
+    "url": "https://www.manytearsrescue.org/adopt/dogs/6305/",
+    "name": "Rosita",
+    "breed": "Cocker Spaniel",
+    "age": "5 years",
+    "sex": "Female",
+    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
+    "distance_miles": 150.3,
+    "source": "Many Tears",
+    "reserved": false,
+    "first_seen": "2026-11-08T16:17:08.636589+00:00"
+  },
+  {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6304/",
     "name": "Rita",
     "breed": "Cocker Spaniel",
@@ -598,18 +646,6 @@
     "source": "Many Tears",
     "reserved": false,
     "first_seen": "2026-11-07T16:06:03.455816+00:00"
-  },
-  {
-    "url": "https://www.ferneanimalsanctuary.org/animal/poppy/",
-    "name": "Poppy",
-    "breed": "Collie/Springer match",
-    "age": "3 years",
-    "sex": "Female",
-    "location": "Ferne Animal Sanctuary (Chard, Somerset)",
-    "distance_miles": 86.4,
-    "source": "Ferne",
-    "reserved": false,
-    "first_seen": "2026-11-04T17:31:12.168025+00:00"
   },
   {
     "url": "https://www.margaretgreenanimalrescue.org.uk/dog/56634/",
@@ -668,7 +704,7 @@
     "location": "Margaret Green (Wareham, Dorset)",
     "distance_miles": 49.7,
     "source": "Margaret Green",
-    "reserved": true,
+    "reserved": false,
     "first_seen": "2026-10-30T15:43:59.398394+00:00"
   },
   {
@@ -944,6 +980,18 @@
     "location": "Second Chance Animal Rescue (Southampton)",
     "distance_miles": 20.4,
     "source": "Second Chance Animal Rescue",
+    "reserved": false,
+    "first_seen": null
+  },
+  {
+    "url": "https://rrauk.com/floki-handsome-intelligent-blue-merle-border-collie/",
+    "name": "Floki",
+    "breed": "Collie/Springer match (Romanian rescue)",
+    "age": null,
+    "sex": null,
+    "location": "RRAUK (Hampshire / Bordon fosters)",
+    "distance_miles": 23.4,
+    "source": "RRAUK",
     "reserved": false,
     "first_seen": null
   },
