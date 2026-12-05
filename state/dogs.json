@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/daisy",
+    "name": "Daisy",
+    "breed": "Spaniel: English Springer",
+    "age": "10 Years\n  \n      ,     11 Months",
+    "sex": null,
+    "location": "Battersea Old Windsor",
+    "distance_miles": 50.8,
+    "source": "Battersea",
+    "reserved": false,
+    "first_seen": "2026-12-05T13:44:22.235434+00:00"
+  },
+  {
     "url": "https://www.caessr.org.uk/rehoming/dogs/needing-homes.html#chester",
     "name": "Chester",
     "breed": "Cocker / English Springer Spaniel",
@@ -48,18 +60,6 @@
     "first_seen": "2026-12-04T16:22:56.662710+00:00"
   },
   {
-    "url": "https://woodgreen.org.uk/pets/ralphy-dachshund-dog/",
-    "name": "Pets available for adoption",
-    "breed": "Border Collie x Lurcher Dachshund",
-    "age": null,
-    "sex": null,
-    "location": "Woodgreen Pets Charity (Godmanchester, Cambs)",
-    "distance_miles": 110.5,
-    "source": "Woodgreen Pets Charity",
-    "reserved": false,
-    "first_seen": "2026-12-04T16:22:56.662710+00:00"
-  },
-  {
     "url": "https://www.lastchanceanimalrescue.co.uk/kennel/dog.php#Brora",
     "name": "Brora",
     "breed": "Springer Spaniel",
@@ -80,18 +80,6 @@
     "location": "Ferne Animal Sanctuary (Chard, Somerset)",
     "distance_miles": 86.4,
     "source": "Ferne",
-    "reserved": false,
-    "first_seen": "2026-12-04T07:31:24.800983+00:00"
-  },
-  {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6404/",
-    "name": "Trix",
-    "breed": "Cocker Spaniel",
-    "age": "7 years",
-    "sex": "Female",
-    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
     "reserved": false,
     "first_seen": "2026-12-04T07:31:24.800983+00:00"
   },
@@ -272,6 +260,18 @@
     "location": "Teckels Animal Sanctuary (Whitminster, Glos)",
     "distance_miles": 90.0,
     "source": "Teckels Animal Sanctuary",
+    "reserved": false,
+    "first_seen": "2026-11-27T23:00:51.307651+00:00"
+  },
+  {
+    "url": "https://www.pawprints2freedom.co.uk/post/mia-8-year-old-female",
+    "name": "Mia",
+    "breed": "Collie/Springer match",
+    "age": "8 years",
+    "sex": "Female",
+    "location": "Pawprints to Freedom (UK-wide fosters)",
+    "distance_miles": 107.1,
+    "source": "Pawprints to Freedom",
     "reserved": false,
     "first_seen": "2026-11-27T23:00:51.307651+00:00"
   },
@@ -500,18 +500,6 @@
     "location": "Ferne Animal Sanctuary (Chard, Somerset)",
     "distance_miles": 86.4,
     "source": "Ferne",
-    "reserved": false,
-    "first_seen": "2026-11-14T14:25:59.820210+00:00"
-  },
-  {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6346/",
-    "name": "Mabli",
-    "breed": "Collie",
-    "age": "11 months",
-    "sex": "Female",
-    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
     "reserved": false,
     "first_seen": "2026-11-14T14:25:59.820210+00:00"
   },
@@ -840,18 +828,6 @@
     "first_seen": "2026-09-01T12:47:24.560355+00:00"
   },
   {
-    "url": "https://www.protectingprelovedbordercollies.org.uk/dogs-for-rehoming#efa",
-    "name": "Efa",
-    "breed": "Border Collie (rescue specialist)",
-    "age": "1 year",
-    "sex": null,
-    "location": "PPBC (Ammanford, Wales; UK-wide fosters)",
-    "distance_miles": 147.3,
-    "source": "PPBC",
-    "reserved": false,
-    "first_seen": "2026-09-01T12:47:24.560355+00:00"
-  },
-  {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6128/",
     "name": "Lucy",
     "breed": "Spaniel",
@@ -862,18 +838,6 @@
     "source": "Many Tears",
     "reserved": false,
     "first_seen": "2026-08-27T16:22:06.600503+00:00"
-  },
-  {
-    "url": "https://www.protectingprelovedbordercollies.org.uk/dogs-for-rehoming#trixie",
-    "name": "Trixie",
-    "breed": "Border Collie (rescue specialist)",
-    "age": "5 years",
-    "sex": null,
-    "location": "PPBC (Ammanford, Wales; UK-wide fosters)",
-    "distance_miles": 147.3,
-    "source": "PPBC",
-    "reserved": false,
-    "first_seen": "2026-08-19T12:52:22.656864+00:00"
   },
   {
     "url": "https://woodgreen.org.uk/pets/max-border-collie-x-lurcher-dog/",
