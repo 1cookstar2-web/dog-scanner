@@ -156,18 +156,6 @@
     "first_seen": "2026-12-02T09:23:42.226244+00:00"
   },
   {
-    "url": "https://spanielaid.co.uk/spaniel/murphy-sa5778/",
-    "name": "Murphy",
-    "breed": "Spaniel (mix)",
-    "age": "2 years 10 months",
-    "sex": "Male",
-    "location": "York, England",
-    "distance_miles": null,
-    "source": "Spaniel Aid",
-    "reserved": false,
-    "first_seen": "2026-12-02T09:23:42.226244+00:00"
-  },
-  {
     "url": "https://spanielaid.co.uk/spaniel/stanley-sa5709/",
     "name": "Stanley",
     "breed": "Show cocker spaniel",
@@ -202,18 +190,6 @@
     "source": "Spaniel Aid",
     "reserved": false,
     "first_seen": "2026-12-02T09:23:42.226244+00:00"
-  },
-  {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3681514",
-    "name": "Mickey",
-    "breed": "Collie (Border) Cross",
-    "age": "7y 6m",
-    "sex": "Male",
-    "location": "Dogs Trust Evesham (Worcestershire)",
-    "distance_miles": 99.5,
-    "source": "Dogs Trust",
-    "reserved": false,
-    "first_seen": "2026-12-01T11:33:32.896699+00:00"
   },
   {
     "url": "https://dogsnhomes.org.uk/adopt-a-dog/male-brittany-spaniel-for-adoption/",
@@ -260,18 +236,6 @@
     "location": "CAESSR (UK-wide fosters)",
     "distance_miles": null,
     "source": "CAESSR",
-    "reserved": false,
-    "first_seen": "2026-11-28T13:41:41.967973+00:00"
-  },
-  {
-    "url": "https://spanielaid.co.uk/spaniel/archie-sa5658/",
-    "name": "Archie",
-    "breed": "Spaniel (mix)",
-    "age": "2 years 6 months",
-    "sex": "Male",
-    "location": "Alfreton, Derbyshire, England",
-    "distance_miles": 161.1,
-    "source": "Spaniel Aid",
     "reserved": false,
     "first_seen": "2026-11-28T13:41:41.967973+00:00"
   },
