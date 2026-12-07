@@ -1,9 +1,45 @@
 [
   {
+    "url": "https://www.lastchanceanimalrescue.co.uk/kennel/dog.php#Evie",
+    "name": "Evie",
+    "breed": "Cocker Spaniel X Pom",
+    "age": "7yrs",
+    "sex": "Female",
+    "location": "Last Chance New Romney",
+    "distance_miles": 85.3,
+    "source": "Last Chance",
+    "reserved": false,
+    "first_seen": "2026-12-07T23:23:37.205471+00:00"
+  },
+  {
+    "url": "https://www.ferneanimalsanctuary.org/animal/tahlia/",
+    "name": "Tahlia",
+    "breed": "Collie/Springer match",
+    "age": null,
+    "sex": "Female",
+    "location": "Ferne Animal Sanctuary (Chard, Somerset)",
+    "distance_miles": 86.4,
+    "source": "Ferne",
+    "reserved": false,
+    "first_seen": "2026-12-07T23:23:37.205471+00:00"
+  },
+  {
+    "url": "https://www.oldies.org.uk/2026/millie-the-velcro-collie-oldies-club-fostered-bedford",
+    "name": "Millie the Velcro collie!",
+    "breed": "Senior dog (Collie/Springer match)",
+    "age": null,
+    "sex": null,
+    "location": "Oldies Club, fostered Bedford",
+    "distance_miles": null,
+    "source": "Oldies Club",
+    "reserved": false,
+    "first_seen": "2026-12-07T23:23:37.205471+00:00"
+  },
+  {
     "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/molly",
     "name": "Molly",
     "breed": "Collie: Border",
-    "age": "6 Years\n  \n      ,     2 Months",
+    "age": "6 Years\n  \n      ,     3 Months",
     "sex": null,
     "location": "Battersea Old Windsor",
     "distance_miles": 50.8,
@@ -46,18 +82,6 @@
     "source": "CAESSR",
     "reserved": false,
     "first_seen": "2026-12-05T04:37:21.729332+00:00"
-  },
-  {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/retriever-labrador/3680811",
-    "name": "Lunar",
-    "breed": "Retriever (Labrador) Cross \u00d7 Spaniel (English Springer)",
-    "age": "2y 11m",
-    "sex": "Female",
-    "location": "Dogs Trust Evesham (Worcestershire)",
-    "distance_miles": 99.5,
-    "source": "Dogs Trust",
-    "reserved": false,
-    "first_seen": "2026-12-04T23:26:14.768722+00:00"
   },
   {
     "url": "https://woodgreen.org.uk/pets/calli-lurcher-x-collie-dog/",
@@ -168,18 +192,6 @@
     "first_seen": "2026-12-02T09:23:42.226244+00:00"
   },
   {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3680172",
-    "name": "Avery",
-    "breed": "Collie (Border)",
-    "age": "3 years",
-    "sex": "Female",
-    "location": "Dogs Trust Harefield (West London)",
-    "distance_miles": 60.6,
-    "source": "Dogs Trust",
-    "reserved": true,
-    "first_seen": "2026-12-02T09:23:42.226244+00:00"
-  },
-  {
     "url": "https://spanielaid.co.uk/spaniel/enzo-sa5727/",
     "name": "Enzo",
     "breed": "Cocker spaniel",
@@ -262,18 +274,6 @@
     "source": "Pawprints to Freedom",
     "reserved": false,
     "first_seen": "2026-11-27T23:00:51.307651+00:00"
-  },
-  {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/terrier-patterdale/3680217",
-    "name": "Jax",
-    "breed": "Terrier (Patterdale) Cross \u00d7 Collie (Border)",
-    "age": "1y 7m",
-    "sex": "Male",
-    "location": "Dogs Trust Evesham (Worcestershire)",
-    "distance_miles": 99.5,
-    "source": "Dogs Trust",
-    "reserved": false,
-    "first_seen": "2026-11-27T14:48:58.303094+00:00"
   },
   {
     "url": "https://www.dogsblog.com/peanut-12/",
@@ -375,12 +375,12 @@
     "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/darci",
     "name": "Darci",
     "breed": "Collie",
-    "age": "1 Year\n  \n      ,     7 Months",
+    "age": "1 Year\n  \n      ,     8 Months",
     "sex": null,
     "location": "Battersea London",
     "distance_miles": 60.4,
     "source": "Battersea",
-    "reserved": false,
+    "reserved": true,
     "first_seen": "2026-11-20T20:47:07.425667+00:00"
   },
   {
@@ -444,18 +444,6 @@
     "first_seen": "2026-11-18T18:00:07.010358+00:00"
   },
   {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670364",
-    "name": "Thistle",
-    "breed": "Collie (Border) Cross",
-    "age": "3y 8m",
-    "sex": "Female",
-    "location": "Dogs Trust Salisbury (Wiltshire)",
-    "distance_miles": 40.5,
-    "source": "Dogs Trust",
-    "reserved": false,
-    "first_seen": "2026-11-16T18:24:31.066712+00:00"
-  },
-  {
     "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/barney",
     "name": "Barney",
     "breed": "Collie: Border",
@@ -477,6 +465,18 @@
     "distance_miles": 67.4,
     "source": "Battersea",
     "reserved": false,
+    "first_seen": "2026-11-16T18:24:31.066712+00:00"
+  },
+  {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670364",
+    "name": "Thistle",
+    "breed": "Collie (Border) Cross",
+    "age": "3y 8m",
+    "sex": "Female",
+    "location": "Dogs Trust Salisbury (Wiltshire)",
+    "distance_miles": 40.5,
+    "source": "Dogs Trust",
+    "reserved": true,
     "first_seen": "2026-11-16T18:24:31.066712+00:00"
   },
   {
@@ -502,18 +502,6 @@
     "source": "Spaniel Aid",
     "reserved": false,
     "first_seen": "2026-11-14T14:25:59.820210+00:00"
-  },
-  {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3631624",
-    "name": "Rosie",
-    "breed": "Collie (Border)",
-    "age": "2y 3m",
-    "sex": "Female",
-    "location": "Dogs Trust Evesham (Worcestershire)",
-    "distance_miles": 99.5,
-    "source": "Dogs Trust",
-    "reserved": false,
-    "first_seen": "2026-11-12T18:45:52.326343+00:00"
   },
   {
     "url": "https://themayhew.org/dogs/ryder/",
@@ -568,18 +556,6 @@
     "name": "Rhea",
     "breed": "Cocker Spaniel",
     "age": "4 years",
-    "sex": "Female",
-    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
-    "reserved": false,
-    "first_seen": "2026-11-08T16:17:08.636589+00:00"
-  },
-  {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6305/",
-    "name": "Rosita",
-    "breed": "Cocker Spaniel",
-    "age": "5 years",
     "sex": "Female",
     "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
     "distance_miles": 150.3,
