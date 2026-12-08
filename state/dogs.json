@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://woodgreen.org.uk/pets/calli-collie-cross-dog/",
+    "name": "Calli",
+    "breed": "collie cross",
+    "age": "8 years",
+    "sex": "Female",
+    "location": "Woodgreen Pets Charity (Godmanchester, Cambs)",
+    "distance_miles": 110.5,
+    "source": "Woodgreen Pets Charity",
+    "reserved": false,
+    "first_seen": "2026-12-08T20:43:44.075546+00:00"
+  },
+  {
     "url": "https://www.lastchanceanimalrescue.co.uk/kennel/dog.php#Evie",
     "name": "Evie",
     "breed": "Cocker Spaniel X Pom",
@@ -84,18 +96,6 @@
     "first_seen": "2026-12-05T04:37:21.729332+00:00"
   },
   {
-    "url": "https://woodgreen.org.uk/pets/calli-lurcher-x-collie-dog/",
-    "name": "Calli",
-    "breed": "collie",
-    "age": "8 years",
-    "sex": "Female",
-    "location": "Woodgreen Pets Charity (Godmanchester, Cambs)",
-    "distance_miles": 110.5,
-    "source": "Woodgreen Pets Charity",
-    "reserved": false,
-    "first_seen": "2026-12-04T16:22:56.662710+00:00"
-  },
-  {
     "url": "https://themayhew.org/dogs/saka/",
     "name": "Saka",
     "breed": "Cocker Spaniel",
@@ -140,18 +140,6 @@
     "location": "Battersea Old Windsor",
     "distance_miles": 50.8,
     "source": "Battersea",
-    "reserved": false,
-    "first_seen": "2026-12-03T11:54:10.268963+00:00"
-  },
-  {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6382/",
-    "name": "Aniseed",
-    "breed": "Cocker Spaniel",
-    "age": "2 years",
-    "sex": "Female",
-    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
     "reserved": false,
     "first_seen": "2026-12-03T11:54:10.268963+00:00"
   },
@@ -346,18 +334,6 @@
     "source": "Dogsblog",
     "reserved": false,
     "first_seen": "2026-11-25T13:32:16.452303+00:00"
-  },
-  {
-    "url": "https://www.ferneanimalsanctuary.org/animal/rufus/",
-    "name": "Rufus",
-    "breed": "Collie/Springer match",
-    "age": null,
-    "sex": "Male",
-    "location": "Ferne Animal Sanctuary (Chard, Somerset)",
-    "distance_miles": 86.4,
-    "source": "Ferne",
-    "reserved": false,
-    "first_seen": "2026-11-24T20:23:30.009258+00:00"
   },
   {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6359/",
@@ -564,18 +540,6 @@
     "first_seen": "2026-11-08T16:17:08.636589+00:00"
   },
   {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6304/",
-    "name": "Rita",
-    "breed": "Cocker Spaniel",
-    "age": "4 years",
-    "sex": "Female",
-    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
-    "reserved": false,
-    "first_seen": "2026-11-07T16:06:03.455816+00:00"
-  },
-  {
     "url": "https://www.margaretgreenanimalrescue.org.uk/dog/56634/",
     "name": "Blaze",
     "breed": "Border Collie",
@@ -622,18 +586,6 @@
     "source": "Dogs Trust",
     "reserved": true,
     "first_seen": "2026-11-02T09:23:18.452523+00:00"
-  },
-  {
-    "url": "https://www.margaretgreenanimalrescue.org.uk/dog/56621/",
-    "name": "Fig",
-    "breed": "German Shepherd X Border Collie",
-    "age": "0 years",
-    "sex": "Female",
-    "location": "Margaret Green (Wareham, Dorset)",
-    "distance_miles": 49.7,
-    "source": "Margaret Green",
-    "reserved": false,
-    "first_seen": "2026-10-30T15:43:59.398394+00:00"
   },
   {
     "url": "https://teckelsanimalsanctuaries.co.uk/animals/chestnut/",
