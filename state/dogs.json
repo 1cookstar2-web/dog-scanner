@@ -1,5 +1,29 @@
 [
   {
+    "url": "https://www.rspca.org.uk/local/sussex-west-branch/findapet/details/KING/BSA2152844/rehome",
+    "name": "King",
+    "breed": "Cocker Spaniel",
+    "age": "2 Years (approx)",
+    "sex": null,
+    "location": "RSPCA Sussex West (Mount Noddy, Chichester)",
+    "distance_miles": 11.1,
+    "source": "RSPCA Sussex West",
+    "reserved": true,
+    "first_seen": "2026-12-09T18:54:00.800637+00:00"
+  },
+  {
+    "url": "https://www.nessr.org/single-post/dexter-7-year-old-working-cocker-spaniel",
+    "name": "Dexter",
+    "breed": "Working Cocker Spaniel",
+    "age": "7 year old",
+    "sex": null,
+    "location": "NESSR (North of England)",
+    "distance_miles": 232.5,
+    "source": "NESSR",
+    "reserved": false,
+    "first_seen": "2026-12-09T18:54:00.800637+00:00"
+  },
+  {
     "url": "https://woodgreen.org.uk/pets/calli-collie-cross-dog/",
     "name": "Calli",
     "breed": "collie cross",
@@ -70,18 +94,6 @@
     "source": "Last Chance",
     "reserved": false,
     "first_seen": "2026-12-05T21:33:43.684283+00:00"
-  },
-  {
-    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/daisy",
-    "name": "Daisy",
-    "breed": "Spaniel: English Springer",
-    "age": "10 Years\n  \n      ,     12 Months",
-    "sex": null,
-    "location": "Battersea Old Windsor",
-    "distance_miles": 50.8,
-    "source": "Battersea",
-    "reserved": true,
-    "first_seen": "2026-12-05T13:44:22.235434+00:00"
   },
   {
     "url": "https://www.caessr.org.uk/rehoming/dogs/needing-homes.html#chester",
@@ -266,7 +278,7 @@
   {
     "url": "https://spanielaid.co.uk/spaniel/stanley-sa5732/",
     "name": "Stanley",
-    "breed": "Springer spaniel",
+    "breed": "Spaniel (mix)",
     "age": "4 years",
     "sex": "Male",
     "location": "Devizes, Wiltshire, England",
@@ -286,18 +298,6 @@
     "source": "Dogs Trust",
     "reserved": false,
     "first_seen": "2026-11-26T14:17:47.066662+00:00"
-  },
-  {
-    "url": "https://www.dogsblog.com/maddie-63/",
-    "name": "Maddie",
-    "breed": "Springer Spaniel",
-    "age": "6+ years",
-    "sex": "Female",
-    "location": "South West England",
-    "distance_miles": null,
-    "source": "Dogsblog",
-    "reserved": false,
-    "first_seen": "2026-11-25T22:41:49.517537+00:00"
   },
   {
     "url": "https://www.margaretgreenanimalrescue.org.uk/dog/56559/",
@@ -324,30 +324,6 @@
     "first_seen": "2026-11-25T13:32:16.452303+00:00"
   },
   {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6359/",
-    "name": "Axolotl",
-    "breed": "Cocker Spaniel",
-    "age": "6 years",
-    "sex": "Female",
-    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
-    "reserved": false,
-    "first_seen": "2026-11-22T09:22:04.323971+00:00"
-  },
-  {
-    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/darci",
-    "name": "Darci",
-    "breed": "Collie",
-    "age": "1 Year\n  \n      ,     8 Months",
-    "sex": null,
-    "location": "Battersea London",
-    "distance_miles": 60.4,
-    "source": "Battersea",
-    "reserved": true,
-    "first_seen": "2026-11-20T20:47:07.425667+00:00"
-  },
-  {
     "url": "https://spanielaid.co.uk/spaniel/maebel-sa5761/",
     "name": "Maebel",
     "breed": "Cocker spaniel cross",
@@ -368,6 +344,18 @@
     "location": "Dogs Trust Harefield (West London)",
     "distance_miles": 60.6,
     "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-11-20T12:46:58.893078+00:00"
+  },
+  {
+    "url": "https://oxfordshireanimalsanctuary.org.uk/animals/rita/",
+    "name": "Rita",
+    "breed": "Cocker Spaniel",
+    "age": "3",
+    "sex": "Female",
+    "location": "Oxfordshire Animal Sanctuary (Stadhampton, Oxon)",
+    "distance_miles": 60.7,
+    "source": "Oxfordshire Animal Sanctuary",
     "reserved": false,
     "first_seen": "2026-11-20T12:46:58.893078+00:00"
   },
@@ -420,18 +408,6 @@
     "first_seen": "2026-11-16T18:24:31.066712+00:00"
   },
   {
-    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/marmalade",
-    "name": "Marmalade",
-    "breed": "Collie: Border",
-    "age": "4 Years\n  \n      ,     4 Months",
-    "sex": null,
-    "location": "Battersea Brands Hatch",
-    "distance_miles": 67.4,
-    "source": "Battersea",
-    "reserved": false,
-    "first_seen": "2026-11-16T18:24:31.066712+00:00"
-  },
-  {
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670364",
     "name": "Thistle",
     "breed": "Collie (Border) Cross",
@@ -440,6 +416,18 @@
     "location": "Dogs Trust Salisbury (Wiltshire)",
     "distance_miles": 40.5,
     "source": "Dogs Trust",
+    "reserved": true,
+    "first_seen": "2026-11-16T18:24:31.066712+00:00"
+  },
+  {
+    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/marmalade",
+    "name": "Marmalade",
+    "breed": "Collie: Border",
+    "age": "4 Years\n  \n      ,     4 Months",
+    "sex": null,
+    "location": "Battersea Brands Hatch",
+    "distance_miles": 67.4,
+    "source": "Battersea",
     "reserved": true,
     "first_seen": "2026-11-16T18:24:31.066712+00:00"
   },
