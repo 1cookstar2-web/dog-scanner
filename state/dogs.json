@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3683604",
+    "name": "Olive",
+    "breed": "Collie (Border)",
+    "age": "1y 6m",
+    "sex": "Female",
+    "location": "Dogs Trust Evesham (Worcestershire)",
+    "distance_miles": 99.5,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-12-11T16:59:33.089865+00:00"
+  },
+  {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6428/",
     "name": "Nanook",
     "breed": "Collie",
@@ -106,18 +118,6 @@
     "source": "Battersea",
     "reserved": true,
     "first_seen": "2026-12-05T21:33:43.684283+00:00"
-  },
-  {
-    "url": "https://www.caessr.org.uk/rehoming/dogs/needing-homes.html#chester",
-    "name": "Chester",
-    "breed": "Cocker / English Springer Spaniel",
-    "age": null,
-    "sex": null,
-    "location": "CAESSR (UK-wide fosters)",
-    "distance_miles": null,
-    "source": "CAESSR",
-    "reserved": false,
-    "first_seen": "2026-12-05T04:37:21.729332+00:00"
   },
   {
     "url": "https://themayhew.org/dogs/saka/",
@@ -276,6 +276,18 @@
     "first_seen": "2026-11-27T23:00:51.307651+00:00"
   },
   {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/terrier-patterdale/3680217",
+    "name": "Jax",
+    "breed": "Terrier (Patterdale) Cross \u00d7 Collie (Border)",
+    "age": "1y 7m",
+    "sex": "Male",
+    "location": "Dogs Trust Evesham (Worcestershire)",
+    "distance_miles": 99.5,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-11-27T14:48:58.303094+00:00"
+  },
+  {
     "url": "https://www.dogsblog.com/peanut-12/",
     "name": "Peanut",
     "breed": "Spaniel Cross",
@@ -408,18 +420,6 @@
     "first_seen": "2026-11-18T18:00:07.010358+00:00"
   },
   {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/spaniel-english-springer/3673075",
-    "name": "Ludo",
-    "breed": "Spaniel (English Springer)",
-    "age": "7y 9m",
-    "sex": "Male",
-    "location": "Dogs Trust Evesham (Worcestershire)",
-    "distance_miles": 99.5,
-    "source": "Dogs Trust",
-    "reserved": false,
-    "first_seen": "2026-11-17T19:14:03.472273+00:00"
-  },
-  {
     "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/barney",
     "name": "Barney",
     "breed": "Collie: Border",
@@ -478,6 +478,18 @@
     "source": "Spaniel Aid",
     "reserved": false,
     "first_seen": "2026-11-14T14:25:59.820210+00:00"
+  },
+  {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3631624",
+    "name": "Rosie",
+    "breed": "Collie (Border)",
+    "age": "2y 3m",
+    "sex": "Female",
+    "location": "Dogs Trust Evesham (Worcestershire)",
+    "distance_miles": 99.5,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-11-12T18:45:52.326343+00:00"
   },
   {
     "url": "https://www.protectingprelovedbordercollies.org.uk/dogs-for-rehoming#comet",
