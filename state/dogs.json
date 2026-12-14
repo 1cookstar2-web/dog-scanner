@@ -1,5 +1,101 @@
 [
   {
+    "url": "https://wadars.co.uk/wadars_dogs/lato/",
+    "name": "Lato \u2013 available",
+    "breed": "Boarder Collie cross Male",
+    "age": "6 months",
+    "sex": "Male",
+    "location": "Wadars (Worthing, West Sussex)",
+    "distance_miles": 23.8,
+    "source": "Wadars",
+    "reserved": false,
+    "first_seen": "2026-12-14T21:44:38.357423+00:00"
+  },
+  {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670214",
+    "name": "Holly",
+    "breed": "Collie (Border) Cross",
+    "age": "1y 2m",
+    "sex": "Female",
+    "location": "Dogs Trust Salisbury (Wiltshire)",
+    "distance_miles": 40.5,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-12-14T21:44:38.357423+00:00"
+  },
+  {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670215",
+    "name": "Ivy",
+    "breed": "Collie (Border) Cross",
+    "age": "3y 7m",
+    "sex": "Female",
+    "location": "Dogs Trust Salisbury (Wiltshire)",
+    "distance_miles": 40.5,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-12-14T21:44:38.357423+00:00"
+  },
+  {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/new-zealand-huntaway/3674188",
+    "name": "Ozzy",
+    "breed": "New Zealand Huntaway Cross \u00d7 Collie (Border)",
+    "age": "4y 5m",
+    "sex": "Male",
+    "location": "Dogs Trust Newbury (Berkshire)",
+    "distance_miles": 45.3,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-12-14T21:44:38.357423+00:00"
+  },
+  {
+    "url": "https://www.margaretgreenanimalrescue.org.uk/dog/56695/",
+    "name": "Goose",
+    "breed": "Labrador X Spaniel",
+    "age": "0 years",
+    "sex": "Male",
+    "location": "Margaret Green (Wareham, Dorset)",
+    "distance_miles": 49.7,
+    "source": "Margaret Green",
+    "reserved": false,
+    "first_seen": "2026-12-14T21:44:38.357423+00:00"
+  },
+  {
+    "url": "https://www.manytearsrescue.org/adopt/dogs/6413/",
+    "name": "Babybell",
+    "breed": "Cocker Spaniel",
+    "age": "5 years",
+    "sex": "Female",
+    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
+    "distance_miles": 150.3,
+    "source": "Many Tears",
+    "reserved": false,
+    "first_seen": "2026-12-14T21:44:38.357423+00:00"
+  },
+  {
+    "url": "https://www.manytearsrescue.org/adopt/dogs/6414/",
+    "name": "Brie",
+    "breed": "Springer Spaniel",
+    "age": "1 year",
+    "sex": "Female",
+    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
+    "distance_miles": 150.3,
+    "source": "Many Tears",
+    "reserved": false,
+    "first_seen": "2026-12-14T21:44:38.357423+00:00"
+  },
+  {
+    "url": "https://www.manytearsrescue.org/adopt/dogs/6415/",
+    "name": "Bubbles",
+    "breed": "Cocker spaniel",
+    "age": "3 years",
+    "sex": "Female",
+    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
+    "distance_miles": 150.3,
+    "source": "Many Tears",
+    "reserved": false,
+    "first_seen": "2026-12-14T21:44:38.357423+00:00"
+  },
+  {
     "url": "https://heathlands.org.uk/dog.php?id=889",
     "name": "Joss",
     "breed": "6 years - Border Collie",
@@ -120,18 +216,6 @@
     "first_seen": "2026-12-07T23:23:37.205471+00:00"
   },
   {
-    "url": "https://www.oldies.org.uk/2026/millie-the-velcro-collie-oldies-club-fostered-bedford",
-    "name": "Millie the Velcro collie!",
-    "breed": "Senior dog (Collie/Springer match)",
-    "age": null,
-    "sex": null,
-    "location": "Oldies Club, fostered Bedford",
-    "distance_miles": null,
-    "source": "Oldies Club",
-    "reserved": false,
-    "first_seen": "2026-12-07T23:23:37.205471+00:00"
-  },
-  {
     "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/molly",
     "name": "Molly",
     "breed": "Collie: Border",
@@ -192,6 +276,30 @@
     "first_seen": "2026-12-04T07:31:24.800983+00:00"
   },
   {
+    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/bailey",
+    "name": "Bailey",
+    "breed": "Spaniel: Cocker",
+    "age": "9 Months",
+    "sex": null,
+    "location": "Battersea Old Windsor",
+    "distance_miles": 50.8,
+    "source": "Battersea",
+    "reserved": false,
+    "first_seen": "2026-12-03T11:54:10.268963+00:00"
+  },
+  {
+    "url": "https://www.manytearsrescue.org/adopt/dogs/6382/",
+    "name": "Aniseed",
+    "breed": "Cocker Spaniel",
+    "age": "2 years",
+    "sex": "Female",
+    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
+    "distance_miles": 150.3,
+    "source": "Many Tears",
+    "reserved": false,
+    "first_seen": "2026-12-03T11:54:10.268963+00:00"
+  },
+  {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6361/",
     "name": "Azuki",
     "breed": "Cocker Spaniel",
@@ -201,18 +309,6 @@
     "distance_miles": 150.3,
     "source": "Many Tears",
     "reserved": false,
-    "first_seen": "2026-12-03T11:54:10.268963+00:00"
-  },
-  {
-    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/bailey",
-    "name": "Bailey",
-    "breed": "Spaniel: Cocker",
-    "age": "9 Months",
-    "sex": null,
-    "location": "Battersea Old Windsor",
-    "distance_miles": 50.8,
-    "source": "Battersea",
-    "reserved": true,
     "first_seen": "2026-12-03T11:54:10.268963+00:00"
   },
   {
@@ -276,28 +372,16 @@
     "first_seen": "2026-11-30T09:48:04.714816+00:00"
   },
   {
-    "url": "https://spanielaid.co.uk/spaniel/lincoln-sa5652/",
-    "name": "Lincoln",
-    "breed": "Spaniel (mix)",
-    "age": "1 year",
-    "sex": "Male",
-    "location": "Sidlesham, West Sussex, England",
-    "distance_miles": 19.6,
-    "source": "Spaniel Aid",
+    "url": "https://teckelsanimalsanctuaries.co.uk/animals/tilly/",
+    "name": "Tilly",
+    "breed": "Cocker spaniel x Shar Pei",
+    "age": "9 months",
+    "sex": "Female",
+    "location": "Teckels Animal Sanctuary (Whitminster, Glos)",
+    "distance_miles": 90.0,
+    "source": "Teckels Animal Sanctuary",
     "reserved": false,
-    "first_seen": "2026-11-28T21:25:29.780013+00:00"
-  },
-  {
-    "url": "https://www.ferneanimalsanctuary.org/animal/teddy/",
-    "name": "Teddy",
-    "breed": "Collie/Springer match",
-    "age": null,
-    "sex": "Male",
-    "location": "Ferne Animal Sanctuary (Chard, Somerset)",
-    "distance_miles": 86.4,
-    "source": "Ferne",
-    "reserved": false,
-    "first_seen": "2026-11-28T13:41:41.967973+00:00"
+    "first_seen": "2026-11-27T23:00:51.307651+00:00"
   },
   {
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/terrier-patterdale/3680217",
@@ -310,6 +394,30 @@
     "source": "Dogs Trust",
     "reserved": false,
     "first_seen": "2026-11-27T14:48:58.303094+00:00"
+  },
+  {
+    "url": "https://www.dogsblog.com/peanut-12/",
+    "name": "Peanut",
+    "breed": "Spaniel Cross",
+    "age": "0-1 years",
+    "sex": "Male",
+    "location": "Location not tagged",
+    "distance_miles": null,
+    "source": "Dogsblog",
+    "reserved": false,
+    "first_seen": "2026-11-27T14:48:58.303094+00:00"
+  },
+  {
+    "url": "https://www.dogsblog.com/sabrina-19/",
+    "name": "Sabrina",
+    "breed": "Cocker Spaniel Cross",
+    "age": "3-5 years",
+    "sex": "Female",
+    "location": "Location not tagged",
+    "distance_miles": null,
+    "source": "Dogsblog",
+    "reserved": false,
+    "first_seen": "2026-11-25T13:32:16.452303+00:00"
   },
   {
     "url": "https://spanielaid.co.uk/spaniel/maebel-sa5761/",
@@ -492,6 +600,30 @@
     "first_seen": "2026-11-08T16:17:08.636589+00:00"
   },
   {
+    "url": "https://www.manytearsrescue.org/adopt/dogs/6313/",
+    "name": "Rhonda",
+    "breed": "Cocker Spaniel",
+    "age": "3 years",
+    "sex": "Female",
+    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
+    "distance_miles": 150.3,
+    "source": "Many Tears",
+    "reserved": false,
+    "first_seen": "2026-11-06T11:35:49.736550+00:00"
+  },
+  {
+    "url": "https://www.margaretgreenanimalrescue.org.uk/dog/56634/",
+    "name": "Blaze",
+    "breed": "Border Collie",
+    "age": "8 years",
+    "sex": "Male",
+    "location": "Margaret Green (Wareham, Dorset)",
+    "distance_miles": 49.7,
+    "source": "Margaret Green",
+    "reserved": true,
+    "first_seen": "2026-11-04T17:31:12.168025+00:00"
+  },
+  {
     "url": "https://mutts-in-distress.org.uk/mutts-dogs/#octavia",
     "name": "Octavia",
     "breed": "Border Collie",
@@ -500,6 +632,18 @@
     "location": "Mutts in Distress (Herts/Essex)",
     "distance_miles": 87.0,
     "source": "Mutts in Distress",
+    "reserved": false,
+    "first_seen": "2026-11-02T19:40:48.216181+00:00"
+  },
+  {
+    "url": "https://www.dogsblog.com/carly-21/",
+    "name": "Carly",
+    "breed": "Border Collie",
+    "age": "0-1 years",
+    "sex": "Female",
+    "location": "Location not tagged",
+    "distance_miles": null,
+    "source": "Dogsblog",
     "reserved": false,
     "first_seen": "2026-11-02T19:40:48.216181+00:00"
   },
@@ -514,6 +658,18 @@
     "source": "Dogs Trust",
     "reserved": true,
     "first_seen": "2026-11-02T09:23:18.452523+00:00"
+  },
+  {
+    "url": "https://teckelsanimalsanctuaries.co.uk/animals/chestnut/",
+    "name": "Chestnut",
+    "breed": "Spaniel",
+    "age": "6 months",
+    "sex": "Male",
+    "location": "Teckels Animal Sanctuary (Whitminster, Glos)",
+    "distance_miles": 90.0,
+    "source": "Teckels Animal Sanctuary",
+    "reserved": false,
+    "first_seen": "2026-10-29T12:53:00.283731+00:00"
   },
   {
     "url": "https://woodgreen.org.uk/pets/alfie-border-collie-dog/",
@@ -636,16 +792,16 @@
     "first_seen": "2026-09-30T15:07:18.916817+00:00"
   },
   {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6098/",
-    "name": "Moxy",
-    "breed": "Cocker Spaniel",
-    "age": "5 years",
-    "sex": "Female",
-    "location": "Many Tears (In Foster: Lelant,  Cornwall; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
+    "url": "https://wadars.co.uk/wadars_dogs/irwin-coming-soon-2/",
+    "name": "Irwin \u2013 found a home",
+    "breed": "Boarder Collie cross Male",
+    "age": "6 months",
+    "sex": "Male",
+    "location": "Wadars (Worthing, West Sussex)",
+    "distance_miles": 23.8,
+    "source": "Wadars",
     "reserved": false,
-    "first_seen": "2026-09-05T09:27:19.518999+00:00"
+    "first_seen": "2026-09-15T10:22:39.204009+00:00"
   },
   {
     "url": "https://www.arundawndogrescue.co.uk/shelterdogs",
@@ -696,6 +852,30 @@
     "first_seen": "2026-08-06T12:17:53.465165+00:00"
   },
   {
+    "url": "https://www.dogsblog.com/glen-17/",
+    "name": "Glen",
+    "breed": "Collie Cross",
+    "age": "6+ years",
+    "sex": "Male",
+    "location": "Location not tagged",
+    "distance_miles": null,
+    "source": "Dogsblog",
+    "reserved": false,
+    "first_seen": "2026-07-27T11:51:20.330850+00:00"
+  },
+  {
+    "url": "https://www.dogsblog.com/lara-57/",
+    "name": "Lara",
+    "breed": "Springer Spaniel",
+    "age": "3-5 years",
+    "sex": "Female",
+    "location": "Location not tagged",
+    "distance_miles": null,
+    "source": "Dogsblog",
+    "reserved": false,
+    "first_seen": "2026-07-27T11:51:20.330850+00:00"
+  },
+  {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6022/",
     "name": "Pop",
     "breed": "Collie x Jack Russell Terrier",
@@ -706,6 +886,18 @@
     "source": "Many Tears",
     "reserved": false,
     "first_seen": "2026-07-22T12:07:12.673552+00:00"
+  },
+  {
+    "url": "https://www.dogsblog.com/margot-17/",
+    "name": "Margot",
+    "breed": "Collie Cross",
+    "age": "1-2 years",
+    "sex": "Female",
+    "location": "In Yorkshirehumberside",
+    "distance_miles": null,
+    "source": "Dogsblog",
+    "reserved": false,
+    "first_seen": "2026-06-09T10:17:29.124426+00:00"
   },
   {
     "url": "https://www.protectingprelovedbordercollies.org.uk/dogs-for-rehoming#daisy",
@@ -752,18 +944,6 @@
     "location": "Arundawn Dog Rescue (Horsham, West Sussex)",
     "distance_miles": 34.7,
     "source": "Arundawn",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/akita/3621821",
-    "name": "Hugo",
-    "breed": "Akita Cross \u00d7 Collie (Border)",
-    "age": "2y 1m",
-    "sex": "Male",
-    "location": "Dogs Trust Newbury (Berkshire)",
-    "distance_miles": 45.3,
-    "source": "Dogs Trust",
     "reserved": false,
     "first_seen": null
   },
@@ -836,18 +1016,6 @@
     "location": "Heathlands Animal Sanctuary (Royston, Herts)",
     "distance_miles": 96.9,
     "source": "Heathlands Animal Sanctuary",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://www.saveourspaniels.org.uk/dogs-needing-homes",
-    "name": "Zar",
-    "breed": "Breton / Spaniel mix",
-    "age": "2",
-    "sex": null,
-    "location": "Save Our Spaniels (Grantham, Lincolnshire; UK-wide fosters)",
-    "distance_miles": 107.1,
-    "source": "Save Our Spaniels",
     "reserved": false,
     "first_seen": null
   },
@@ -972,6 +1140,18 @@
     "first_seen": null
   },
   {
+    "url": "https://www.dogsblog.com/bilbo-29/",
+    "name": "Bilbo",
+    "breed": "Spaniel Cross",
+    "age": "3-5 years",
+    "sex": "Male",
+    "location": "South East England",
+    "distance_miles": null,
+    "source": "Dogsblog",
+    "reserved": false,
+    "first_seen": null
+  },
+  {
     "url": "https://essw.co.uk/#aimee",
     "name": "Aimee",
     "breed": "English Springer Spaniel (rescue specialist)",
@@ -1056,6 +1236,18 @@
     "first_seen": null
   },
   {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/akita/3621821",
+    "name": "Hugo",
+    "breed": "Akita Cross \u00d7 Collie (Border)",
+    "age": "2y 1m",
+    "sex": "Male",
+    "location": "Dogs Trust Newbury (Berkshire)",
+    "distance_miles": 45.3,
+    "source": "Dogs Trust",
+    "reserved": true,
+    "first_seen": null
+  },
+  {
     "url": "https://spanielaid.co.uk/spaniel/blu-sa5105/",
     "name": "Blu",
     "breed": "Sprollie (Springer spaniel x Collie)",
@@ -1076,6 +1268,54 @@
     "location": "Burry Port, Carmarthenshire, Wales",
     "distance_miles": 152.1,
     "source": "Spaniel Aid",
+    "reserved": false,
+    "first_seen": null
+  },
+  {
+    "url": "https://www.dogsblog.com/elsa-75/",
+    "name": "Elsa",
+    "breed": "Spaniel Cross",
+    "age": null,
+    "sex": null,
+    "location": "Location not tagged",
+    "distance_miles": null,
+    "source": "Dogsblog",
+    "reserved": false,
+    "first_seen": null
+  },
+  {
+    "url": "https://www.dogsblog.com/ernesto-2/",
+    "name": "Ernesto",
+    "breed": "Collie Cross",
+    "age": "3-5 years",
+    "sex": "Male",
+    "location": "Location not tagged",
+    "distance_miles": null,
+    "source": "Dogsblog",
+    "reserved": false,
+    "first_seen": null
+  },
+  {
+    "url": "https://www.dogsblog.com/sherlock-26/",
+    "name": "Sherlock",
+    "breed": "Spaniel Cross",
+    "age": null,
+    "sex": null,
+    "location": "Location not tagged",
+    "distance_miles": null,
+    "source": "Dogsblog",
+    "reserved": false,
+    "first_seen": null
+  },
+  {
+    "url": "https://www.dogsblog.com/syd-7/",
+    "name": "Syd",
+    "breed": "Cocker Spaniel Cross",
+    "age": null,
+    "sex": null,
+    "location": "Location not tagged",
+    "distance_miles": null,
+    "source": "Dogsblog",
     "reserved": false,
     "first_seen": null
   }
