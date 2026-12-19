@@ -876,30 +876,6 @@
     "first_seen": "2026-05-15T17:11:25.750652+00:00"
   },
   {
-    "url": "https://www.secondchanceanimalrescue.co.uk/2026/04/27/lola/",
-    "name": "Lola",
-    "breed": "Collie/Springer match",
-    "age": "11 month",
-    "sex": null,
-    "location": "Second Chance Animal Rescue (Southampton)",
-    "distance_miles": 20.4,
-    "source": "Second Chance Animal Rescue",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://www.secondchanceanimalrescue.co.uk/2025/01/12/saint/",
-    "name": "Saint",
-    "breed": "Collie/Springer match",
-    "age": "11 months",
-    "sex": null,
-    "location": "Second Chance Animal Rescue (Southampton)",
-    "distance_miles": 20.4,
-    "source": "Second Chance Animal Rescue",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
     "url": "https://www.arundawndogrescue.co.uk/bigwins",
     "name": "Bigwins",
     "breed": "Collie/Springer match",
