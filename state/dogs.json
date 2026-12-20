@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.manytearsrescue.org/adopt/dogs/6433/",
+    "name": "Denver",
+    "breed": "Collie",
+    "age": "7 years",
+    "sex": "Male",
+    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
+    "distance_miles": 150.3,
+    "source": "Many Tears",
+    "reserved": false,
+    "first_seen": "2026-12-20T14:03:59.663050+00:00"
+  },
+  {
     "url": "https://www.rspcasolentbranch.org.uk/jinx/",
     "name": "Jinx",
     "breed": "Spaniel",
@@ -70,6 +82,18 @@
     "source": "Wadars",
     "reserved": false,
     "first_seen": "2026-12-17T13:38:55.676061+00:00"
+  },
+  {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/spaniel-english-springer/3682868",
+    "name": "Freddy",
+    "breed": "Spaniel (English Springer)",
+    "age": "12y 3m",
+    "sex": "Male",
+    "location": "Dogs Trust Evesham (Worcestershire)",
+    "distance_miles": 99.5,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-12-17T00:29:29.013696+00:00"
   },
   {
     "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/eric",
@@ -264,18 +288,6 @@
     "first_seen": "2026-12-09T18:54:00.800637+00:00"
   },
   {
-    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/molly",
-    "name": "Molly",
-    "breed": "Collie: Border",
-    "age": "6 Years\n  \n      ,     3 Months",
-    "sex": null,
-    "location": "Battersea Old Windsor",
-    "distance_miles": 50.8,
-    "source": "Battersea",
-    "reserved": false,
-    "first_seen": "2026-12-05T21:33:43.684283+00:00"
-  },
-  {
     "url": "https://www.lastchanceanimalrescue.co.uk/kennel/dog.php#Groot",
     "name": "Groot",
     "breed": "\u2014",
@@ -285,6 +297,18 @@
     "distance_miles": 53.5,
     "source": "Last Chance",
     "reserved": false,
+    "first_seen": "2026-12-05T21:33:43.684283+00:00"
+  },
+  {
+    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/molly",
+    "name": "Molly",
+    "breed": "Collie: Border",
+    "age": "6 Years\n  \n      ,     3 Months",
+    "sex": null,
+    "location": "Battersea Old Windsor",
+    "distance_miles": 50.8,
+    "source": "Battersea",
+    "reserved": true,
     "first_seen": "2026-12-05T21:33:43.684283+00:00"
   },
   {
@@ -310,6 +334,18 @@
     "source": "Last Chance",
     "reserved": false,
     "first_seen": "2026-12-04T07:31:24.800983+00:00"
+  },
+  {
+    "url": "https://www.manytearsrescue.org/adopt/dogs/6382/",
+    "name": "Aniseed",
+    "breed": "Cocker Spaniel",
+    "age": "2 years",
+    "sex": "Female",
+    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
+    "distance_miles": 150.3,
+    "source": "Many Tears",
+    "reserved": false,
+    "first_seen": "2026-12-03T11:54:10.268963+00:00"
   },
   {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6361/",
@@ -670,18 +706,6 @@
     "source": "Collie Rescue R&S",
     "reserved": false,
     "first_seen": "2026-10-26T14:12:24.536512+00:00"
-  },
-  {
-    "url": "https://thebordercolliespot.com/dogs-needing-homes/#basil",
-    "name": "Basil",
-    "breed": "Border Collie (rescue specialist)",
-    "age": null,
-    "sex": null,
-    "location": "Border Collie Spot (Binfield, Berkshire)",
-    "distance_miles": 45.8,
-    "source": "Border Collie Spot",
-    "reserved": false,
-    "first_seen": "2026-10-25T16:41:14.011811+00:00"
   },
   {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6260/",
