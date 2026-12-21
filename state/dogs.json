@@ -84,18 +84,6 @@
     "first_seen": "2026-12-17T13:38:55.676061+00:00"
   },
   {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/spaniel-english-springer/3682868",
-    "name": "Freddy",
-    "breed": "Spaniel (English Springer)",
-    "age": "12y 3m",
-    "sex": "Male",
-    "location": "Dogs Trust Evesham (Worcestershire)",
-    "distance_miles": 99.5,
-    "source": "Dogs Trust",
-    "reserved": false,
-    "first_seen": "2026-12-17T00:29:29.013696+00:00"
-  },
-  {
     "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/eric",
     "name": "Eric",
     "breed": "Spaniel: English Springer",
@@ -104,6 +92,18 @@
     "location": "Battersea London",
     "distance_miles": 60.4,
     "source": "Battersea",
+    "reserved": false,
+    "first_seen": "2026-12-17T00:29:29.013696+00:00"
+  },
+  {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/spaniel-english-springer/3682868",
+    "name": "Freddy",
+    "breed": "Spaniel (English Springer)",
+    "age": "12y 3m",
+    "sex": "Male",
+    "location": "Dogs Trust Evesham (Worcestershire)",
+    "distance_miles": 99.5,
+    "source": "Dogs Trust",
     "reserved": true,
     "first_seen": "2026-12-17T00:29:29.013696+00:00"
   },
@@ -288,6 +288,18 @@
     "first_seen": "2026-12-09T18:54:00.800637+00:00"
   },
   {
+    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/molly",
+    "name": "Molly",
+    "breed": "Collie: Border",
+    "age": "6 Years\n  \n      ,     3 Months",
+    "sex": null,
+    "location": "Battersea Old Windsor",
+    "distance_miles": 50.8,
+    "source": "Battersea",
+    "reserved": false,
+    "first_seen": "2026-12-05T21:33:43.684283+00:00"
+  },
+  {
     "url": "https://www.lastchanceanimalrescue.co.uk/kennel/dog.php#Groot",
     "name": "Groot",
     "breed": "\u2014",
@@ -297,18 +309,6 @@
     "distance_miles": 53.5,
     "source": "Last Chance",
     "reserved": false,
-    "first_seen": "2026-12-05T21:33:43.684283+00:00"
-  },
-  {
-    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/molly",
-    "name": "Molly",
-    "breed": "Collie: Border",
-    "age": "6 Years\n  \n      ,     3 Months",
-    "sex": null,
-    "location": "Battersea Old Windsor",
-    "distance_miles": 50.8,
-    "source": "Battersea",
-    "reserved": true,
     "first_seen": "2026-12-05T21:33:43.684283+00:00"
   },
   {
@@ -334,6 +334,18 @@
     "source": "Last Chance",
     "reserved": false,
     "first_seen": "2026-12-04T07:31:24.800983+00:00"
+  },
+  {
+    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/bailey",
+    "name": "Bailey",
+    "breed": "Spaniel: Cocker",
+    "age": "10 Months",
+    "sex": null,
+    "location": "Battersea Old Windsor",
+    "distance_miles": 50.8,
+    "source": "Battersea",
+    "reserved": false,
+    "first_seen": "2026-12-03T11:54:10.268963+00:00"
   },
   {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6382/",
@@ -624,6 +636,18 @@
     "first_seen": "2026-11-08T16:17:08.636589+00:00"
   },
   {
+    "url": "https://www.manytearsrescue.org/adopt/dogs/6305/",
+    "name": "Rosita",
+    "breed": "Cocker Spaniel",
+    "age": "5 years",
+    "sex": "Female",
+    "location": "Many Tears (In Foster: Wakefield,  Yorkshire; UK-wide fosters)",
+    "distance_miles": 150.3,
+    "source": "Many Tears",
+    "reserved": false,
+    "first_seen": "2026-11-08T16:17:08.636589+00:00"
+  },
+  {
     "url": "https://www.margaretgreenanimalrescue.org.uk/dog/56634/",
     "name": "Blaze",
     "breed": "Border Collie",
@@ -720,18 +744,6 @@
     "first_seen": "2026-10-26T14:12:24.536512+00:00"
   },
   {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6260/",
-    "name": "Rebecca",
-    "breed": "Cocker Spaniel",
-    "age": "6 years",
-    "sex": "Female",
-    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
-    "reserved": false,
-    "first_seen": "2026-10-22T09:36:36.959821+00:00"
-  },
-  {
     "url": "https://www.caessr.org.uk/rehoming/dogs/needing-homes.html#reggie",
     "name": "Reggie",
     "breed": "Cocker / English Springer Spaniel",
@@ -790,18 +802,6 @@
     "source": "PPBC",
     "reserved": false,
     "first_seen": "2026-09-30T15:07:18.916817+00:00"
-  },
-  {
-    "url": "https://wadars.co.uk/wadars_dogs/irwin-coming-soon-2/",
-    "name": "Irwin \u2013 found a home",
-    "breed": "Boarder Collie cross Male",
-    "age": "6 months",
-    "sex": "Male",
-    "location": "Wadars (Worthing, West Sussex)",
-    "distance_miles": 23.8,
-    "source": "Wadars",
-    "reserved": false,
-    "first_seen": "2026-09-15T10:22:39.204009+00:00"
   },
   {
     "url": "https://www.arundawndogrescue.co.uk/shelterdogs",
