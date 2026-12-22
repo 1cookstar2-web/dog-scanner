@@ -360,18 +360,6 @@
     "first_seen": "2026-12-03T11:54:10.268963+00:00"
   },
   {
-    "url": "https://spanielaid.co.uk/spaniel/buddy-sa5776/",
-    "name": "Buddy",
-    "breed": "Spaniel (mix)",
-    "age": "1 year 11 months",
-    "sex": "Male",
-    "location": "Southend on Sea, Essex, England",
-    "distance_miles": 92.2,
-    "source": "Spaniel Aid",
-    "reserved": false,
-    "first_seen": "2026-12-02T09:23:42.226244+00:00"
-  },
-  {
     "url": "https://spanielaid.co.uk/spaniel/stanley-sa5709/",
     "name": "Stanley",
     "breed": "Show cocker spaniel",
@@ -464,18 +452,6 @@
     "location": "Oxfordshire Animal Sanctuary (Stadhampton, Oxon)",
     "distance_miles": 60.7,
     "source": "Oxfordshire Animal Sanctuary",
-    "reserved": false,
-    "first_seen": "2026-11-20T12:46:58.893078+00:00"
-  },
-  {
-    "url": "https://spanielaid.co.uk/spaniel/angel-sa5765/",
-    "name": "Angel",
-    "breed": "Spaniel (mix)",
-    "age": "4 years 9 months",
-    "sex": "Female",
-    "location": "Hockley Heath, Solihull, England",
-    "distance_miles": null,
-    "source": "Spaniel Aid",
     "reserved": false,
     "first_seen": "2026-11-20T12:46:58.893078+00:00"
   },
