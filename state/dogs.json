@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://oxfordshireanimalsanctuary.org.uk/animals/lady/",
+    "name": "Lady",
+    "breed": "English Springer Spaniel",
+    "age": "8 months",
+    "sex": "Female",
+    "location": "Oxfordshire Animal Sanctuary (Stadhampton, Oxon)",
+    "distance_miles": 60.7,
+    "source": "Oxfordshire Animal Sanctuary",
+    "reserved": false,
+    "first_seen": "2026-12-23T21:49:41.171382+00:00"
+  },
+  {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6442/",
     "name": "Hope",
     "breed": "Cocker Spaniel",
@@ -588,6 +600,18 @@
     "first_seen": "2026-11-02T19:40:48.216181+00:00"
   },
   {
+    "url": "https://www.dogsblog.com/carly-21/",
+    "name": "Carly",
+    "breed": "Border Collie",
+    "age": "0-1 years",
+    "sex": "Female",
+    "location": "Location not tagged",
+    "distance_miles": null,
+    "source": "Dogsblog",
+    "reserved": false,
+    "first_seen": "2026-11-02T19:40:48.216181+00:00"
+  },
+  {
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3673340",
     "name": "Mollie",
     "breed": "Collie (Border) Cross",
@@ -603,7 +627,7 @@
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3672591",
     "name": "Trixie",
     "breed": "Collie (Border) Cross",
-    "age": "1y 8m",
+    "age": "1 years",
     "sex": "Female",
     "location": "Dogs Trust Evesham (Worcestershire)",
     "distance_miles": 99.5,
@@ -780,6 +804,18 @@
     "first_seen": "2026-07-27T11:51:20.330850+00:00"
   },
   {
+    "url": "https://www.dogsblog.com/lara-57/",
+    "name": "Lara",
+    "breed": "Springer Spaniel",
+    "age": "3-5 years",
+    "sex": "Female",
+    "location": "Location not tagged",
+    "distance_miles": null,
+    "source": "Dogsblog",
+    "reserved": false,
+    "first_seen": "2026-07-27T11:51:20.330850+00:00"
+  },
+  {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6022/",
     "name": "Pop",
     "breed": "Collie x Jack Russell Terrier",
@@ -836,18 +872,6 @@
     "location": "Second Chance Animal Rescue (Southampton)",
     "distance_miles": 20.4,
     "source": "Second Chance Animal Rescue",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://rrauk.com/floki-handsome-intelligent-blue-merle-border-collie/",
-    "name": "Floki",
-    "breed": "Collie/Springer match (Romanian rescue)",
-    "age": null,
-    "sex": null,
-    "location": "RRAUK (Hampshire / Bordon fosters)",
-    "distance_miles": 23.4,
-    "source": "RRAUK",
     "reserved": false,
     "first_seen": null
   },
