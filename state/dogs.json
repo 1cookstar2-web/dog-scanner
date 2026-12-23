@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.manytearsrescue.org/adopt/dogs/6442/",
+    "name": "Hope",
+    "breed": "Cocker Spaniel",
+    "age": "6 years",
+    "sex": "Female",
+    "location": "Many Tears (Many Tears,  Llanelli,  Carmarthenshire; UK-wide fosters)",
+    "distance_miles": 150.3,
+    "source": "Many Tears",
+    "reserved": false,
+    "first_seen": "2026-12-23T16:52:05.105290+00:00"
+  },
+  {
     "url": "https://www.rspcasolentbranch.org.uk/jinx/",
     "name": "Jinx",
     "breed": "Spaniel",
@@ -552,18 +564,6 @@
     "first_seen": "2026-11-08T16:17:08.636589+00:00"
   },
   {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6305/",
-    "name": "Rosita",
-    "breed": "Cocker Spaniel",
-    "age": "5 years",
-    "sex": "Female",
-    "location": "Many Tears (In Foster: Wakefield,  Yorkshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
-    "reserved": false,
-    "first_seen": "2026-11-08T16:17:08.636589+00:00"
-  },
-  {
     "url": "https://www.margaretgreenanimalrescue.org.uk/dog/56634/",
     "name": "Blaze",
     "breed": "Border Collie",
@@ -584,18 +584,6 @@
     "location": "Mutts in Distress (Herts/Essex)",
     "distance_miles": 87.0,
     "source": "Mutts in Distress",
-    "reserved": false,
-    "first_seen": "2026-11-02T19:40:48.216181+00:00"
-  },
-  {
-    "url": "https://www.dogsblog.com/carly-21/",
-    "name": "Carly",
-    "breed": "Border Collie",
-    "age": "0-1 years",
-    "sex": "Female",
-    "location": "Location not tagged",
-    "distance_miles": null,
-    "source": "Dogsblog",
     "reserved": false,
     "first_seen": "2026-11-02T19:40:48.216181+00:00"
   },
@@ -720,6 +708,18 @@
     "first_seen": "2026-09-30T15:07:18.916817+00:00"
   },
   {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3616525",
+    "name": "Monty",
+    "breed": "Collie (Border) Cross",
+    "age": "1y 7m",
+    "sex": "Male",
+    "location": "Dogs Trust Evesham (Worcestershire)",
+    "distance_miles": 99.5,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-09-10T17:29:35.287215+00:00"
+  },
+  {
     "url": "https://www.arundawndogrescue.co.uk/shelterdogs",
     "name": "OUR Shelter DOGS",
     "breed": "JOEY Male Bull Terrier x Collie Born March",
@@ -773,18 +773,6 @@
     "breed": "Collie Cross",
     "age": "6+ years",
     "sex": "Male",
-    "location": "Location not tagged",
-    "distance_miles": null,
-    "source": "Dogsblog",
-    "reserved": false,
-    "first_seen": "2026-07-27T11:51:20.330850+00:00"
-  },
-  {
-    "url": "https://www.dogsblog.com/lara-57/",
-    "name": "Lara",
-    "breed": "Springer Spaniel",
-    "age": "3-5 years",
-    "sex": "Female",
     "location": "Location not tagged",
     "distance_miles": null,
     "source": "Dogsblog",
@@ -848,6 +836,18 @@
     "location": "Second Chance Animal Rescue (Southampton)",
     "distance_miles": 20.4,
     "source": "Second Chance Animal Rescue",
+    "reserved": false,
+    "first_seen": null
+  },
+  {
+    "url": "https://rrauk.com/floki-handsome-intelligent-blue-merle-border-collie/",
+    "name": "Floki",
+    "breed": "Collie/Springer match (Romanian rescue)",
+    "age": null,
+    "sex": null,
+    "location": "RRAUK (Hampshire / Bordon fosters)",
+    "distance_miles": 23.4,
+    "source": "RRAUK",
     "reserved": false,
     "first_seen": null
   },
