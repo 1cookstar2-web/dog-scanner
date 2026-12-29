@@ -104,7 +104,7 @@
     "location": "Battersea Old Windsor",
     "distance_miles": 50.8,
     "source": "Battersea",
-    "reserved": true,
+    "reserved": false,
     "first_seen": "2026-12-24T15:56:53.953958+00:00"
   },
   {
@@ -190,6 +190,18 @@
     "source": "Wadars",
     "reserved": false,
     "first_seen": "2026-12-17T13:38:55.676061+00:00"
+  },
+  {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/spaniel-english-springer/3682868",
+    "name": "Freddy",
+    "breed": "Spaniel (English Springer)",
+    "age": "12y 4m",
+    "sex": "Male",
+    "location": "Dogs Trust Evesham (Worcestershire)",
+    "distance_miles": 99.5,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-12-17T00:29:29.013696+00:00"
   },
   {
     "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/eric",
@@ -430,18 +442,6 @@
     "source": "Spaniel Aid",
     "reserved": false,
     "first_seen": "2026-12-02T09:23:42.226244+00:00"
-  },
-  {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3681514",
-    "name": "Mickey",
-    "breed": "Collie (Border) Cross",
-    "age": "7y 6m",
-    "sex": "Male",
-    "location": "Dogs Trust Evesham (Worcestershire)",
-    "distance_miles": 99.5,
-    "source": "Dogs Trust",
-    "reserved": true,
-    "first_seen": "2026-12-01T11:33:32.896699+00:00"
   },
   {
     "url": "https://dogsnhomes.org.uk/adopt-a-dog/male-brittany-spaniel-for-adoption/",
