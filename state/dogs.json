@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://dbarc.org.uk/animals-for-rehoming/p/gz46tr766wr68dr-kchc5-c9yck-grhr7-y2ssc-8ncm3-xwplp-t42dl-ml6xc-krphj-ew2jc-hwry6-29sk3-n4xtb-hpwy8-pxm8l-rb93j-9hxbm-94n97-7xjns-at9t4-w597y-yptt9-9yp79-byd6z-7edad-s3b46-g29t9-as5le",
+    "name": "Marley",
+    "breed": "Border Collie",
+    "age": "Aprox. 2 Years",
+    "sex": "Male",
+    "location": "DBARC (Hurst, Wokingham)",
+    "distance_miles": 46.3,
+    "source": "DBARC",
+    "reserved": true,
+    "first_seen": "2026-12-29T19:09:39.420292+00:00"
+  },
+  {
     "url": "https://oxfordshireanimalsanctuary.org.uk/animals/waffle-3/",
     "name": "Waffle",
     "breed": "Sprocker",
@@ -192,30 +204,6 @@
     "first_seen": "2026-12-17T13:38:55.676061+00:00"
   },
   {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/spaniel-english-springer/3682868",
-    "name": "Freddy",
-    "breed": "Spaniel (English Springer)",
-    "age": "12y 4m",
-    "sex": "Male",
-    "location": "Dogs Trust Evesham (Worcestershire)",
-    "distance_miles": 99.5,
-    "source": "Dogs Trust",
-    "reserved": false,
-    "first_seen": "2026-12-17T00:29:29.013696+00:00"
-  },
-  {
-    "url": "https://www.battersea.org.uk/dogs/dog-rehoming-gallery/eric",
-    "name": "Eric",
-    "breed": "Spaniel: English Springer",
-    "age": "2 Years\n  \n      ,     4 Months",
-    "sex": null,
-    "location": "Battersea London",
-    "distance_miles": 60.4,
-    "source": "Battersea",
-    "reserved": true,
-    "first_seen": "2026-12-17T00:29:29.013696+00:00"
-  },
-  {
     "url": "https://www.spanielassist.com/adopt#archie",
     "name": "Archie",
     "breed": "Cocker Spaniel / Working Cocker",
@@ -252,18 +240,6 @@
     "first_seen": "2026-12-14T21:44:38.357423+00:00"
   },
   {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670214",
-    "name": "Holly",
-    "breed": "Collie (Border) Cross",
-    "age": "1y 3m",
-    "sex": "Female",
-    "location": "Dogs Trust Salisbury (Wiltshire)",
-    "distance_miles": 40.5,
-    "source": "Dogs Trust",
-    "reserved": false,
-    "first_seen": "2026-12-14T21:44:38.357423+00:00"
-  },
-  {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6413/",
     "name": "Babybell",
     "breed": "Cocker Spaniel",
@@ -288,10 +264,10 @@
     "first_seen": "2026-12-14T21:44:38.357423+00:00"
   },
   {
-    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670215",
-    "name": "Ivy",
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670214",
+    "name": "Holly",
     "breed": "Collie (Border) Cross",
-    "age": "3y 8m",
+    "age": "1y 3m",
     "sex": "Female",
     "location": "Dogs Trust Salisbury (Wiltshire)",
     "distance_miles": 40.5,
@@ -694,18 +670,6 @@
     "source": "Many Tears",
     "reserved": false,
     "first_seen": "2026-10-22T09:36:36.959821+00:00"
-  },
-  {
-    "url": "https://www.manytearsrescue.org/adopt/dogs/6286/",
-    "name": "Erin",
-    "breed": "Cocker Spaniel",
-    "age": "5 years",
-    "sex": "Female",
-    "location": "Many Tears (In Foster: Sancton Nr Market Weighton,  East Riding Of Yorkshire; UK-wide fosters)",
-    "distance_miles": 150.3,
-    "source": "Many Tears",
-    "reserved": false,
-    "first_seen": "2026-10-20T12:18:26.107983+00:00"
   },
   {
     "url": "https://www.caessr.org.uk/rehoming/dogs/needing-homes.html#reggie",
