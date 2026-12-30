@@ -216,6 +216,18 @@
     "first_seen": "2026-12-14T21:44:38.357423+00:00"
   },
   {
+    "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3683604",
+    "name": "Olive",
+    "breed": "Collie (Border)",
+    "age": "1y 7m",
+    "sex": "Female",
+    "location": "Dogs Trust Evesham (Worcestershire)",
+    "distance_miles": 99.5,
+    "source": "Dogs Trust",
+    "reserved": false,
+    "first_seen": "2026-12-11T16:59:33.089865+00:00"
+  },
+  {
     "url": "https://www.manytearsrescue.org/adopt/dogs/6428/",
     "name": "Nanook",
     "breed": "Collie",
@@ -600,30 +612,6 @@
     "first_seen": "2026-05-15T17:11:25.750652+00:00"
   },
   {
-    "url": "https://www.secondchanceanimalrescue.co.uk/2026/04/27/lola/",
-    "name": "Lola",
-    "breed": "Collie/Springer match",
-    "age": "11 month",
-    "sex": null,
-    "location": "Second Chance Animal Rescue (Southampton)",
-    "distance_miles": 20.4,
-    "source": "Second Chance Animal Rescue",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
-    "url": "https://www.secondchanceanimalrescue.co.uk/2025/01/12/saint/",
-    "name": "Saint",
-    "breed": "Collie/Springer match",
-    "age": "11 months",
-    "sex": null,
-    "location": "Second Chance Animal Rescue (Southampton)",
-    "distance_miles": 20.4,
-    "source": "Second Chance Animal Rescue",
-    "reserved": false,
-    "first_seen": null
-  },
-  {
     "url": "https://www.arundawndogrescue.co.uk/bigwins",
     "name": "Bigwins",
     "breed": "Collie/Springer match",
@@ -680,6 +668,18 @@
     "location": "Ferne Animal Sanctuary (Chard, Somerset)",
     "distance_miles": 86.4,
     "source": "Ferne",
+    "reserved": false,
+    "first_seen": null
+  },
+  {
+    "url": "https://www.saveourspaniels.org.uk/dogs-needing-homes",
+    "name": "Nellie",
+    "breed": "Breton / Spaniel mix",
+    "age": "10",
+    "sex": null,
+    "location": "Save Our Spaniels (UK-wide fosters)",
+    "distance_miles": 107.1,
+    "source": "Save Our Spaniels",
     "reserved": false,
     "first_seen": null
   },
