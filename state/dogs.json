@@ -1,5 +1,29 @@
 [
   {
+    "url": "https://teckelsanimalsanctuaries.co.uk/animals/ronnie/",
+    "name": "Ronnie",
+    "breed": "Collie",
+    "age": "7 years",
+    "sex": "Male",
+    "location": "Teckels Animal Sanctuary (Whitminster, Glos)",
+    "distance_miles": 90.0,
+    "source": "Teckels Animal Sanctuary",
+    "reserved": false,
+    "first_seen": "2026-12-31T01:52:14.809614+00:00"
+  },
+  {
+    "url": "https://teckelsanimalsanctuaries.co.uk/animals/rosie/",
+    "name": "Rosie",
+    "breed": "Collie",
+    "age": null,
+    "sex": "Female",
+    "location": "Teckels Animal Sanctuary (Whitminster, Glos)",
+    "distance_miles": 90.0,
+    "source": "Teckels Animal Sanctuary",
+    "reserved": false,
+    "first_seen": "2026-12-31T01:52:14.809614+00:00"
+  },
+  {
     "url": "https://www.margaretgreenanimalrescue.org.uk/dog/56730/",
     "name": "Rocco",
     "breed": "Springer Spaniel",
@@ -456,6 +480,18 @@
     "first_seen": "2026-12-02T09:23:42.226244+00:00"
   },
   {
+    "url": "https://dogsnhomes.org.uk/adopt-a-dog/male-brittany-spaniel-for-adoption/",
+    "name": "Biscuit",
+    "breed": "Spaniel",
+    "age": "4 months",
+    "sex": "Male",
+    "location": "Dogs N Homes (Fleet, Hampshire)",
+    "distance_miles": 35.0,
+    "source": "Dogs N Homes",
+    "reserved": false,
+    "first_seen": "2026-11-30T09:48:04.714816+00:00"
+  },
+  {
     "url": "https://teckelsanimalsanctuaries.co.uk/animals/tilly/",
     "name": "Tilly",
     "breed": "Cocker spaniel x Shar Pei",
@@ -495,7 +531,7 @@
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/collie-border/3670877",
     "name": "Crystal",
     "breed": "Collie (Border) Cross",
-    "age": "7 years",
+    "age": "7y 1m",
     "sex": "Female",
     "location": "Dogs Trust Harefield (West London)",
     "distance_miles": 60.6,
