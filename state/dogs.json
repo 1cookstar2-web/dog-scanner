@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.spanielassist.com/adopt#chestnut",
+    "name": "Chestnut",
+    "breed": "Cocker Spaniel / Working Cocker",
+    "age": null,
+    "sex": null,
+    "location": "Spaniel Assist (UK-wide fosters)",
+    "distance_miles": 107.1,
+    "source": "Spaniel Assist",
+    "reserved": false,
+    "first_seen": "2027-01-01T18:58:11.652576+00:00"
+  },
+  {
     "url": "https://www.dogstrust.org.uk/rehoming/dogs/spaniel-english-springer/3652877",
     "name": "Suede",
     "breed": "Spaniel (English Springer) Cross",
