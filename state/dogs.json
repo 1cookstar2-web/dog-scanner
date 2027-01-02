@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.spanielassist.com/adopt#oscar",
+    "name": "Oscar",
+    "breed": "Cocker Spaniel / Working Cocker",
+    "age": null,
+    "sex": null,
+    "location": "Spaniel Assist (UK-wide fosters)",
+    "distance_miles": 107.1,
+    "source": "Spaniel Assist",
+    "reserved": false,
+    "first_seen": "2027-01-02T00:31:27.050966+00:00"
+  },
+  {
     "url": "https://www.spanielassist.com/adopt#chestnut",
     "name": "Chestnut",
     "breed": "Cocker Spaniel / Working Cocker",
